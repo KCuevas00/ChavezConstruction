@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Service Area | Chavez Construction Inc | West Chicagoland Communities</title>
+  <meta name="description" content="Chavez Construction Inc serves Aurora, Naperville, Wheaton, Downers Grove, Plainfield, Bolingbrook, and 18+ West Chicagoland communities.">
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.0">
+</head>
+<body>
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '.', active: 'service-area', transparent: false }));</script>
+
+  <main>
+    <section class="compact-hero">
+      <div class="compact-hero__bg">
+        <img src="images/featured-development.jpg" alt="West Chicagoland residential and commercial construction">
+      </div>
+      <div class="compact-hero__overlay" aria-hidden="true"></div>
+      <div class="compact-hero__content">
+        <div class="hero-diamond-divider" id="area-hero-diamond"></div>
+        <h1 class="service-hero-title">Serving Aurora, Naperville &amp; West Chicagoland</h1>
+      </div>
+    </section>
+
+    <!-- Intro + Compact Lead Form -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid" style="align-items:start;">
+            <div class="split-content" data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-area-intro"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <p>Rooted in the 630 corridor, Chavez Construction Inc knows the zoning ordinances, municipal building departments, architectural styles, and local soils across West Chicagoland.</p>
+              <p>Whether you are opening a commercial suite in downtown Naperville, expanding a family home in Wheaton, or renovating in Aurora, our crews deliver consistent, nearby site supervision every day.</p>
+              <div class="cta-button-group">
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="area-call-tri"></span>
+                </a>
+              </div>
+            </div>
+            <div class="bg-light" style="padding:2.25rem; border:1px solid var(--border-gray); box-shadow:var(--shadow-small);" id="area-compact-form"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18-City Directory Grid -->
+    <section class="section-pad bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-area-cities"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2">Communities We Serve</h2>
+          <p class="text-muted" style="margin-top:0.75rem; max-width:44rem;">Select a community below to explore local commercial and residential general contracting capabilities.</p>
+          <div class="cities-grid" id="area-cities-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-area-services"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2" style="margin-bottom:2.5rem;">Available Across Every Community</h2>
+          <div class="services-directory-grid" id="area-services-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="cta-banner__bg">
+        <img src="images/banner-porch.jpg" alt="Custom built West Chicagoland property">
+      </div>
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+      <div class="container-large">
+        <div class="cta-banner__content" data-reveal>
+          <h2 class="heading-style-h2">Not Sure If You’re Inside Our Service Radius?</h2>
+          <p>Give Chavez Construction Inc a quick call at (630) 946-9022 or send your project address through our contact form.</p>
+          <a class="btn-pill" href="contact-us.html">
+            <span>Contact Us</span>
+            <span class="btn-pill__circle" id="area-bottom-arrow"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '.' }));</script>
+
+  <script>
+    (function hydrateAreas() {
+      const D = window.CHAVEZ_DATA;
+      const I = ChavezShell.ICONS;
+      document.getElementById('area-hero-diamond').innerHTML = I.diamond;
+      document.getElementById('eyebrow-area-intro').innerHTML = `${I.diamond}<span>Local Permitting &amp; Experience</span>`;
+      document.getElementById('eyebrow-area-cities').innerHTML = `${I.diamond}<span>West Chicagoland Coverage</span>`;
+      document.getElementById('eyebrow-area-services').innerHTML = `${I.diamond}<span>Core Capabilities</span>`;
+      document.getElementById('area-call-tri').innerHTML = I.triangleRight;
+      document.getElementById('area-bottom-arrow').innerHTML = I.arrowRight;
+
+      ChavezShell.mount('#area-compact-form', ChavezShell.renderLeadForm({
+        id: 'area-lead-form',
+        title: 'Check Availability in Your Town',
+        compact: true
+      }));
+
+      document.getElementById('area-cities-grid').innerHTML = D.serviceAreas.map(a => `
+        <a class="city-card" href="service-area/area.html?city=${a.slug}">
+          <div>
+            <div style="font-size:1.125rem; font-weight:600; color:var(--brand-navy);">${a.city}, ${a.state}</div>
+            <div style="font-size:0.85rem; color:var(--ink-muted); margin-top:0.2rem;">${a.region}</div>
+          </div>
+          <span class="city-card__tag">Explore &rarr;</span>
+        </a>
+      `).join('');
+
+      document.getElementById('area-services-grid').innerHTML = D.services.slice(0, 9).map(s => `
+        <a class="service-card" href="services/service.html?slug=${s.slug}">
+          <div class="service-card__rule"></div>
+          <h3 class="service-card__title">${s.title}</h3>
+          <p class="service-card__desc">${s.shortDesc}</p>
+        </a>
+      `).join('');
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

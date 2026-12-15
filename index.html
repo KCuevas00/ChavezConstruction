@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Chavez Construction Inc | General Contractor Commercial &amp; Residential | West Chicagoland</title>
+  <meta name="description" content="Chavez Construction Inc delivers commercial build-outs, custom homes, room additions, and full-service residential remodeling across West Chicagoland. Call (630) 946-9022.">
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chavez Construction Inc | Commercial &amp; Residential General Contractor">
+  <meta property="og:description" content="Commercial build-outs, custom homes, room additions, and luxury remodeling across West Chicagoland. Call (630) 946-9022.">
+  <meta property="og:image" content="images/hero-kitchen.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.0">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Chavez Construction Inc",
+    "description": "General Contractor Commercial & Residential serving West Chicagoland.",
+    "telephone": "+1-630-946-9022",
+    "email": "info@chavezconstructioninc.com",
+    "areaServed": ["Aurora, IL", "Naperville, IL", "Wheaton, IL", "Downers Grove, IL", "Plainfield, IL", "Bolingbrook, IL"],
+    "image": "images/hero-kitchen.jpg"
+  }
+  </script>
+</head>
+<body>
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '.', active: 'home', transparent: true }));</script>
+
+  <main>
+    <!-- 1. Full-Viewport Hero -->
+    <section class="hero-full" aria-label="Hero Showcase">
+      <div class="hero-full__bg">
+        <img src="images/hero-kitchen.jpg" alt="Custom kitchen and architectural remodeling by Chavez Construction Inc">
+      </div>
+      <div class="hero-full__overlay" aria-hidden="true"></div>
+
+      <div class="hero-full__center">
+        <h1 class="hero-title">Commercial &amp; Residential Construction in West Chicagoland</h1>
+      </div>
+
+      <div class="hero-full__bottom">
+        <p class="hero-full__intro">
+          Welcome to Chavez Construction Inc, where thoughtful architectural design meets disciplined general contracting. We build commercial spaces and custom homes crafted to endure and elevate how you work and live.
+        </p>
+        <a class="hero-scroll-btn" href="#Services" aria-label="Scroll to Our Services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Our Services Interactive Tabs (Desktop Split -> Mobile Open Stack) -->
+    <section class="section-pad bg-white" id="Services">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-services"></span>
+            <span class="subtitle-line"></span>
+          </div>
+
+          <div class="services-tabs-grid" data-services-tabs>
+            <!-- Left Interactive Crossfade Media Frame (Desktop) -->
+            <div class="services-media-frame" aria-hidden="true">
+              <img src="images/service-design.jpg" alt="Architectural interior design planning" class="is-active" data-service-photo>
+              <img src="images/service-build.jpg" alt="Structural framing and jobsite craftsmanship" data-service-photo>
+              <img src="images/service-live.jpg" alt="Completed vaulted living addition" data-service-photo>
+            </div>
+
+            <!-- Right Interactive Accordion Tabs -->
+            <div class="services-tab-list">
+              <!-- Tab 1: Design -->
+              <div class="services-tab-item is-active" data-service-tab>
+                <img class="services-tab-mobile-photo" src="images/service-design.jpg" alt="Architectural interior design planning">
+                <button type="button" class="services-tab-header" aria-expanded="true">
+                  <span class="services-tab-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+                  </span>
+                  <span class="services-tab-title">Design</span>
+                </button>
+                <div class="services-tab-body">
+                  <div class="services-tab-body__inner">
+                    <p>Whether planning a ground-up custom home, major residential addition, or commercial tenant suite, our pre-construction team works closely with you to align spatial flow, engineering, and finish selections from day one.</p>
+                    <p>Every floor plan is tailored around structural realities, municipal codes, and your target investment so construction starts with total clarity.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab 2: Build -->
+              <div class="services-tab-item" data-service-tab>
+                <img class="services-tab-mobile-photo" src="images/service-build.jpg" alt="Structural framing and construction craftsmanship">
+                <button type="button" class="services-tab-header" aria-expanded="false">
+                  <span class="services-tab-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                  </span>
+                  <span class="services-tab-title">Build</span>
+                </button>
+                <div class="services-tab-body">
+                  <div class="services-tab-body__inner">
+                    <p>Our licensed crews and veteran trade partners execute heavy framing, mechanical rough-ins, commercial build-outs, and fine architectural millwork with clean daily sites and rigorous quality checkpoints.</p>
+                    <p>From steel beams and foundations to inset cabinetry and tile, we build every layer to perform decades down the road.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab 3: Transform -->
+              <div class="services-tab-item" data-service-tab>
+                <img class="services-tab-mobile-photo" src="images/service-live.jpg" alt="Completed residential and commercial spaces">
+                <button type="button" class="services-tab-header" aria-expanded="false">
+                  <span class="services-tab-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 13v.01"/><path d="M9 17v.01"/></svg>
+                  </span>
+                  <span class="services-tab-title">Transform</span>
+                </button>
+                <div class="services-tab-body">
+                  <div class="services-tab-body__inner">
+                    <p>From vibrant storefronts and corporate offices to bespoke kitchens, bathrooms, and whole-home renovations, Chavez Construction Inc delivers turnkey spaces ready for business or family life.</p>
+                    <p>Ready to move forward? Let’s review your commercial or residential project together.</p>
+                    <a class="btn-pill btn-pill--on-light" href="contact-us.html">
+                      <span>Contact Us</span>
+                      <span class="btn-pill__circle" id="svc-arrow"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Continuous Portfolio Photo Marquee Strip -->
+    <section class="marquee-section" aria-label="Recent Builds Gallery Strip">
+      <div class="marquee-track" id="home-marquee-track"></div>
+    </section>
+
+    <!-- 4. Process — "How it Works?" Sticky Scrollytelling Timeline -->
+    <section class="process-section" data-process-timeline>
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="process-sticky-card">
+            <div class="subtitle-row">
+              <span class="subtitle-label" id="eyebrow-process"></span>
+              <span class="subtitle-line"></span>
+            </div>
+            <h2 class="heading-style-h2">How it Works?</h2>
+            <div class="process-timeline-bar" aria-label="Three Step Process Progress">
+              <div class="process-timeline-track">
+                <div class="process-timeline-fill"></div>
+              </div>
+              <div class="process-node is-active" aria-label="Step 01 Discovery">01</div>
+              <div class="process-node" aria-label="Step 02 Design">02</div>
+              <div class="process-node" aria-label="Step 03 Build">03</div>
+            </div>
+          </div>
+
+          <div class="process-steps-list">
+            <div class="process-step-row" data-reveal>
+              <div>
+                <div class="process-step-kicker">Step 01</div>
+                <h3 class="process-step-title">Discovery</h3>
+                <p class="process-step-desc">We begin by listening. Through an initial consultation and on-site walkthrough, we evaluate your structure, operational needs, timeline, and investment goals for your commercial or residential project.</p>
+              </div>
+              <img class="process-step-photo" src="images/process-discovery.jpg" alt="Architect and contractor reviewing plans during project discovery">
+            </div>
+
+            <div class="process-step-row" data-reveal>
+              <div>
+                <div class="process-step-kicker">Step 02</div>
+                <h3 class="process-step-title">Design</h3>
+                <p class="process-step-desc">Our pre-construction team develops practical architectural layouts, engineering coordination, transparent line-item scopes, and curated material selections so every detail fits your priorities before demolition begins.</p>
+              </div>
+              <img class="process-step-photo" src="images/process-design.jpg" alt="Design-build consultation room with architectural elevations">
+            </div>
+
+            <div class="process-step-row" data-reveal>
+              <div>
+                <div class="process-step-kicker">Step 03</div>
+                <h3 class="process-step-title">Build</h3>
+                <p class="process-step-desc">With permits secured and schedules locked, our general contracting crew brings your blueprints to life—keeping communication open, inspections seamless, and craftsmanship spotless through final handover.</p>
+                <a class="btn-pill btn-pill--on-light" href="contact-us.html">
+                  <span>Contact Us</span>
+                  <span class="btn-pill__circle" id="proc-arrow"></span>
+                </a>
+              </div>
+              <img class="process-step-photo" src="images/portfolio-commercial.jpg" alt="Completed commercial office and showroom build-out">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Mid-Page Full-Bleed CTA Banner -->
+    <section class="cta-banner">
+      <div class="cta-banner__bg">
+        <img src="images/banner-porch.jpg" alt="Custom covered outdoor pavilion and remodeling">
+      </div>
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+      <div class="container-large">
+        <div class="cta-banner__content" data-reveal>
+          <h2 class="heading-style-h2">Have an idea in mind?</h2>
+          <p>Chavez Construction Inc partners with homeowners and business owners across West Chicagoland on commercial build-outs, remodeling, room additions, and custom builds.</p>
+          <a class="btn-pill" href="contact-us.html">
+            <span>Contact Us</span>
+            <span class="btn-pill__circle" id="mid-cta-arrow"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Featured Developments Split (50/50) -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid">
+            <div class="split-content" data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-dev"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <h2 class="heading-style-h2">Built for Business. Crafted for Home.</h2>
+              <p>From multi-unit residential streetscapes and custom homes to turnkey retail storefronts and corporate office suites, our team delivers reliable scheduling and enduring architectural value.</p>
+              <a class="btn-pill btn-pill--on-light" href="developments.html">
+                <span>Learn More</span>
+                <span class="btn-pill__circle" id="dev-arrow"></span>
+              </a>
+            </div>
+            <img class="split-photo" src="images/featured-development.jpg" alt="Custom townhome and multi-unit construction development" data-reveal>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Testimonials Crossfade Carousel -->
+    <section class="section-pad bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="testimonials-grid" data-testimonials>
+            <div class="testimonial-photo-wrap" id="home-testimonial-photos"></div>
+            <div class="testimonial-content-col">
+              <svg class="testimonial-quote-mark" viewBox="0 0 80 64" fill="currentColor" aria-hidden="true">
+                <path d="M18 0C8 0 0 8 0 18v18h20v10c0 5-4 9-10 10v8c14-2 24-12 24-28V0H18zm46 0C54 0 46 8 46 18v18h20v10c0 5-4 9-10 10v8c14-2 24-12 24-28V0H64z"/>
+              </svg>
+              <div class="testimonial-slides" id="home-testimonial-slides"></div>
+              <div class="testimonial-controls">
+                <button type="button" class="circle-arrow-btn" data-testimonial-prev aria-label="Previous testimonial"></button>
+                <button type="button" class="circle-arrow-btn" data-testimonial-next aria-label="Next testimonial"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ Accordion (40% / 60% Split) -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="faq-grid">
+            <div data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-faq"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <h2 class="heading-style-h2" style="margin-bottom:1rem;">Frequently Asked Questions</h2>
+              <p class="text-muted" style="margin-bottom:2rem;">Starting a commercial build-out or home renovation raises important questions. Here are answers to what clients ask most often.</p>
+              <a class="btn-pill btn-pill--on-light" href="contact-us.html">
+                <span>Contact Us</span>
+                <span class="btn-pill__circle" id="faq-arrow"></span>
+              </a>
+            </div>
+            <div class="faq-list" id="home-faq-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '.' }));</script>
+
+  <script>
+    (function hydrateHome() {
+      const D = window.CHAVEZ_DATA;
+      const I = ChavezShell.ICONS;
+
+      // Eyebrows & CTA arrows
+      document.getElementById('eyebrow-services').innerHTML = `${I.diamond}<span>Our Services</span>`;
+      document.getElementById('eyebrow-process').innerHTML = `${I.diamond}<span>Process</span>`;
+      document.getElementById('eyebrow-dev').innerHTML = `${I.diamond}<span>Commercial &amp; Residential Builds</span>`;
+      document.getElementById('eyebrow-faq').innerHTML = `${I.diamond}<span>FAQ</span>`;
+      ['svc-arrow', 'proc-arrow', 'mid-cta-arrow', 'dev-arrow', 'faq-arrow'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = I.arrowRight;
+      });
+
+      // Populate infinite marquee strip (duplicate set for seamless CSS loop)
+      const marqueeItems = D.projects.map(p => `
+        <a class="marquee-item" href="projects/project.html?slug=${p.slug}" aria-label="${p.title}">
+          <img src="${p.image}" alt="${p.title}" loading="lazy">
+        </a>
+      `).join('');
+      document.getElementById('home-marquee-track').innerHTML = marqueeItems + marqueeItems;
+
+      // Testimonials
+      document.getElementById('home-testimonial-photos').innerHTML = D.testimonials.map((t, idx) =>
+        `<img src="${t.image}" alt="${t.author}" class="${idx === 0 ? 'is-active' : ''}">`
+      ).join('');
+      document.getElementById('home-testimonial-slides').innerHTML = D.testimonials.map((t, idx) => `
+        <div class="testimonial-slide ${idx === 0 ? 'is-active' : ''}">
+          <p class="testimonial-quote">${t.quote}</p>
+          <div class="testimonial-author">${t.author}</div>
+          <div class="testimonial-role">${t.role}</div>
+        </div>
+      `).join('');
+      document.querySelector('[data-testimonial-prev]').innerHTML = I.arrowLeft;
+      document.querySelector('[data-testimonial-next]').innerHTML = I.arrowRight;
+
+      // FAQ Accordion
+      document.getElementById('home-faq-list').innerHTML = D.faqs.map((item, idx) => `
+        <div class="faq-item ${idx === 0 ? 'is-open' : ''}">
+          <button type="button" class="faq-trigger" aria-expanded="${idx === 0 ? 'true' : 'false'}">
+            <span>${item.q}</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel">
+            <div class="faq-panel__inner">
+              <p>${item.a}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

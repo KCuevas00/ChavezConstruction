@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Project Case Study | Chavez Construction Inc</title>
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=1.0">
+</head>
+<body>
+  <script src="../js/data.js"></script>
+  <script src="../js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '..', active: 'portfolio', transparent: true }));</script>
+
+  <main>
+    <!-- Full-Viewport Project Hero -->
+    <section class="hero-full">
+      <div class="hero-full__bg">
+        <img id="proj-hero-img" src="../images/portfolio-commercial.jpg" alt="Chavez Construction Inc featured build">
+      </div>
+      <div class="hero-full__overlay" aria-hidden="true"></div>
+
+      <div class="hero-full__center">
+        <h1 class="hero-title" id="proj-hero-title">Project Showcase</h1>
+      </div>
+
+      <div class="hero-full__bottom">
+        <div>
+          <div class="hero-full__badges">
+            <span class="category-badge" id="proj-category">Category</span>
+            <span class="year-badge" id="proj-meta">2025 · West Chicagoland</span>
+          </div>
+          <p class="hero-full__intro" id="proj-summary"></p>
+        </div>
+        <a class="hero-scroll-btn" href="#gallery-section" aria-label="Scroll to Project Gallery">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Gallery + Interactive Lightbox -->
+    <section class="section-pad bg-white" id="gallery-section">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-gallery"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <div class="intro-split" style="margin-bottom:2rem;">
+            <h2 class="heading-style-h2" id="proj-detail-title"></h2>
+            <p class="text-size-medium text-muted" id="proj-detail-desc"></p>
+          </div>
+
+          <div class="project-gallery-controls">
+            <button type="button" class="circle-arrow-btn" id="proj-prev-btn" aria-label="Open previous gallery image"></button>
+            <button type="button" class="circle-arrow-btn" id="proj-next-btn" aria-label="Open next gallery image"></button>
+          </div>
+
+          <div class="project-gallery-grid" id="proj-gallery-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mid CTA -->
+    <section class="cta-banner">
+      <div class="cta-banner__bg">
+        <img src="../images/banner-porch.jpg" alt="Custom build outdoor living pavilion">
+      </div>
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+      <div class="container-large">
+        <div class="cta-banner__content" data-reveal>
+          <h2 class="heading-style-h2">Inspired by This Project?</h2>
+          <p>Call (630) 946-9022 or send us your goals for a residential or commercial consultation.</p>
+          <a class="btn-pill" href="../contact-us.html">
+            <span>Contact Us</span>
+            <span class="btn-pill__circle" id="proj-cta-arrow"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Similar Projects -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-similar"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2" style="margin-bottom:2.25rem;">Explore Similar Builds</h2>
+          <div class="portfolio-grid" id="proj-similar-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-label="Project Gallery Lightbox">
+    <div class="lightbox__top">
+      <span class="lightbox__counter">1 / 1</span>
+      <button type="button" class="lightbox__close" aria-label="Close gallery lightbox">&times;</button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__arrow lightbox__arrow--prev" aria-label="Previous image"></button>
+      <img class="lightbox__img" src="" alt="Expanded project photo">
+      <button type="button" class="lightbox__arrow lightbox__arrow--next" aria-label="Next image"></button>
+    </div>
+    <div class="lightbox__thumbs"></div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '..' }));</script>
+
+  <script>
+    (function hydrateProjectDetail() {
+      const D = window.CHAVEZ_DATA;
+      const I = ChavezShell.ICONS;
+      const slug = new URLSearchParams(window.location.search).get('slug');
+      const proj = D.projects.find(p => p.slug === slug) || D.projects[0];
+
+      document.title = `${proj.title} | Chavez Construction Inc Portfolio`;
+      document.getElementById('proj-hero-img').src = `../${proj.image}`;
+      document.getElementById('proj-hero-img').alt = proj.title;
+      document.getElementById('proj-hero-title').textContent = proj.title;
+      document.getElementById('proj-category').textContent = proj.category;
+      document.getElementById('proj-meta').textContent = `${proj.year} · ${proj.location}`;
+      document.getElementById('proj-summary').textContent = proj.summary;
+      document.getElementById('proj-detail-title').textContent = proj.title;
+      document.getElementById('proj-detail-desc').textContent = proj.description;
+
+      document.getElementById('eyebrow-gallery').innerHTML = `${I.diamond}<span>Gallery</span>`;
+      document.getElementById('eyebrow-similar').innerHTML = `${I.diamond}<span>Portfolio</span>`;
+      document.getElementById('proj-cta-arrow').innerHTML = I.arrowRight;
+      document.getElementById('proj-prev-btn').innerHTML = I.arrowLeft;
+      document.getElementById('proj-next-btn').innerHTML = I.arrowRight;
+      document.querySelector('.lightbox__arrow--prev').innerHTML = I.arrowLeft;
+      document.querySelector('.lightbox__arrow--next').innerHTML = I.arrowRight;
+
+      const imgs = proj.gallery.map(src => `../${src}`);
+      document.getElementById('proj-gallery-grid').innerHTML = imgs.map((src, idx) => `
+        <button type="button" class="gallery-thumb-btn" data-gallery-idx="${idx}" aria-label="Expand image ${idx + 1} of ${proj.title}">
+          <img src="${src}" alt="${proj.title} photo ${idx + 1}">
+        </button>
+      `).join('');
+
+      let activeIdx = 0;
+      document.querySelectorAll('[data-gallery-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeIdx = Number(btn.getAttribute('data-gallery-idx'));
+          if (window.ChavezLightboxOpen) window.ChavezLightboxOpen(imgs, activeIdx);
+        });
+      });
+
+      document.getElementById('proj-prev-btn').addEventListener('click', () => {
+        activeIdx = (activeIdx - 1 + imgs.length) % imgs.length;
+        if (window.ChavezLightboxOpen) window.ChavezLightboxOpen(imgs, activeIdx);
+      });
+      document.getElementById('proj-next-btn').addEventListener('click', () => {
+        activeIdx = (activeIdx + 1) % imgs.length;
+        if (window.ChavezLightboxOpen) window.ChavezLightboxOpen(imgs, activeIdx);
+      });
+
+      const similar = D.projects.filter(p => p.slug !== proj.slug).slice(0, 2);
+      document.getElementById('proj-similar-grid').innerHTML = similar.map(p => `
+        <article class="project-card">
+          <div class="project-card__media">
+            <span class="category-badge project-card__badge">${p.category}</span>
+            <img src="../${p.image}" alt="${p.title}">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">${p.title}</h3>
+            <div class="project-card__year">${p.year} · ${p.location}</div>
+            <div class="project-card__footer">
+              <a class="btn-pill btn-pill--on-light" href="project.html?slug=${p.slug}">
+                <span>Learn More</span>
+                <span class="btn-pill__circle">${I.arrowRight}</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    })();
+  </script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

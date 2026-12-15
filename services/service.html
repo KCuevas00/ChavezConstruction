@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Service Details | Chavez Construction Inc</title>
+
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=1.0">
+</head>
+<body>
+  <script src="../js/data.js"></script>
+  <script src="../js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '..', active: 'services', transparent: false }));</script>
+
+  <main>
+    <section class="compact-hero">
+      <div class="compact-hero__bg">
+        <img id="svc-hero-img" src="../images/hero-kitchen.jpg" alt="Chavez Construction Inc service showcase">
+      </div>
+      <div class="compact-hero__overlay" aria-hidden="true"></div>
+      <div class="compact-hero__content">
+        <div class="hero-diamond-divider" id="svc-det-diamond"></div>
+        <h1 class="service-hero-title" id="svc-det-title">Construction Services</h1>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid" style="align-items:start;">
+            <div class="split-content" data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-svc-det"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <h2 class="heading-style-h2" id="svc-det-heading"></h2>
+              <p id="svc-det-body"></p>
+              <ul class="bullets-list" id="svc-det-highlights"></ul>
+              <div class="cta-button-group" style="margin-top:2rem;">
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="svc-det-call"></span>
+                </a>
+                <a class="btn-pill btn-pill--on-light" href="../services.html">
+                  <span>All Services</span>
+                  <span class="btn-pill__circle" id="svc-det-all"></span>
+                </a>
+              </div>
+            </div>
+            <div class="bg-light" style="padding:2.25rem; border:1px solid var(--border-gray); box-shadow:var(--shadow-small);" id="svc-det-form"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-svc-more"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2" style="margin-bottom:2.25rem;">Explore Related Capabilities</h2>
+          <div class="services-directory-grid" id="svc-related-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="cta-banner__bg">
+        <img src="../images/portfolio-exterior.jpg" alt="Custom remodeled residence">
+      </div>
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+      <div class="container-large">
+        <div class="cta-banner__content" data-reveal>
+          <h2 class="heading-style-h2">Plan Your Build With Confidence</h2>
+          <p>Reach out to Chavez Construction Inc for an on-site estimate across West Chicagoland.</p>
+          <a class="btn-pill" href="../contact-us.html">
+            <span>Contact Us</span>
+            <span class="btn-pill__circle" id="svc-det-bottom"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '..' }));</script>
+
+  <script>
+    (function hydrateServiceDetail() {
+      const D = window.CHAVEZ_DATA;
+      const I = ChavezShell.ICONS;
+      const slug = new URLSearchParams(window.location.search).get('slug');
+      const svc = D.services.find(s => s.slug === slug) || D.services[0];
+
+      document.title = `${svc.title} | Chavez Construction Inc`;
+      document.getElementById('svc-hero-img').src = `../${svc.heroImage}`;
+      document.getElementById('svc-hero-img').alt = svc.title;
+      document.getElementById('svc-det-title').textContent = `${svc.title} in West Chicagoland`;
+      document.getElementById('svc-det-heading').textContent = svc.introHeading;
+      document.getElementById('svc-det-body').textContent = svc.introBody;
+      document.getElementById('svc-det-highlights').innerHTML = svc.highlights.map(h => `<li>${h}</li>`).join('');
+
+      document.getElementById('svc-det-diamond').innerHTML = I.diamond;
+      document.getElementById('eyebrow-svc-det').innerHTML = `${I.diamond}<span>${svc.category} Service</span>`;
+      document.getElementById('eyebrow-svc-more').innerHTML = `${I.diamond}<span>More Services</span>`;
+      document.getElementById('svc-det-call').innerHTML = I.triangleRight;
+      document.getElementById('svc-det-all').innerHTML = I.arrowRight;
+      document.getElementById('svc-det-bottom').innerHTML = I.arrowRight;
+
+      ChavezShell.mount('#svc-det-form', ChavezShell.renderLeadForm({
+        id: 'service-detail-form',
+        title: `Request a ${svc.title} Estimate`,
+        compact: true
+      }));
+
+      const related = D.services.filter(s => s.slug !== svc.slug).slice(0, 6);
+      document.getElementById('svc-related-grid').innerHTML = related.map(s => `
+        <a class="service-card" href="service.html?slug=${s.slug}">
+          <div class="service-card__rule"></div>
+          <h3 class="service-card__title">${s.title}</h3>
+          <p class="service-card__desc">${s.shortDesc}</p>
+        </a>
+      `).join('');
+    })();
+  </script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

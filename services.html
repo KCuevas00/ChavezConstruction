@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Services | Chavez Construction Inc | Commercial &amp; Residential General Contractor</title>
+  <meta name="description" content="Explore commercial build-outs, whole-home remodeling, custom homes, kitchens, bathrooms, additions, and exterior services by Chavez Construction Inc.">
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.0">
+</head>
+<body>
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '.', active: 'services', transparent: false }));</script>
+
+  <main>
+    <!-- Compact Hero -->
+    <section class="compact-hero">
+      <div class="compact-hero__bg">
+        <img src="images/hero-kitchen.jpg" alt="Custom kitchen and interior build by Chavez Construction Inc">
+      </div>
+      <div class="compact-hero__overlay" aria-hidden="true"></div>
+      <div class="compact-hero__content">
+        <div class="hero-diamond-divider" id="svc-hero-diamond"></div>
+        <h1 class="service-hero-title">Commercial &amp; Residential Construction Services in West Chicagoland</h1>
+      </div>
+    </section>
+
+    <!-- Intro + Compact Lead Form -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid" style="align-items:start;">
+            <div class="split-content" data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-svc-intro"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <p>Great commercial spaces and residential homes rarely come from surface-level updates alone. They take structural insight, coordinated MEP engineering, and clean execution from first demo through final trim.</p>
+              <p>Chavez Construction Inc brings commercial and residential general contracting together under one disciplined team—managing architecture, permitting, field supervision, and craft trades so your build stays predictable.</p>
+              <div class="cta-button-group">
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="svc-call-tri"></span>
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-light" style="padding:2.25rem; border:1px solid var(--border-gray); box-shadow:var(--shadow-small);" id="services-compact-form"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alternating Feature Bands -->
+    <section class="section-pad-sm bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid">
+            <img class="split-photo" src="images/portfolio-commercial.jpg" alt="Commercial build-out and office renovation" data-reveal>
+            <div class="split-content" data-reveal>
+              <h2 class="heading-style-h2">Commercial Tenant Build-Outs &amp; Renovations</h2>
+              <p>From retail storefronts and restaurants to modern office suites and showrooms, we coordinate structural steel, acoustic ceilings, glass partitions, ADA restrooms, and municipal inspections on tight opening timelines.</p>
+              <div class="cta-button-group">
+                <a class="btn-pill btn-pill--on-light btn-pill--triangle" href="contact-us.html">
+                  <span>Discuss Your Project</span>
+                  <span class="btn-pill__circle" id="svc-cta-1"></span>
+                </a>
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="svc-call-1"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad-sm bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="split-grid">
+            <div class="split-content" data-reveal>
+              <h2 class="heading-style-h2">Custom Homes, Additions &amp; Full Remodels</h2>
+              <p>Whether opening a main floor with steel beams, building a second-story suite, or renovating a chef’s kitchen and primary bath, our residential team delivers cohesive architecture and lasting finish carpentry.</p>
+              <div class="cta-button-group">
+                <a class="btn-pill btn-pill--on-light btn-pill--triangle" href="contact-us.html">
+                  <span>Discuss Your Project</span>
+                  <span class="btn-pill__circle" id="svc-cta-2"></span>
+                </a>
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="svc-call-2"></span>
+                </a>
+              </div>
+            </div>
+            <img class="split-photo" src="images/service-design.jpg" alt="Custom kitchen and residential remodeling" data-reveal>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15-Card Service Directory Grid -->
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-svc-grid"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2" style="margin-bottom:2.5rem;">Complete Scope Capabilities</h2>
+
+          <div class="services-directory-grid" id="services-cards-grid"></div>
+
+          <div class="cta-button-group cta-button-group--center">
+            <a class="btn-pill btn-pill--on-light btn-pill--triangle" href="contact-us.html">
+              <span>Discuss Your Project</span>
+              <span class="btn-pill__circle" id="svc-cta-3"></span>
+            </a>
+            <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+              <span>Call (630) 946-9022</span>
+              <span class="btn-pill__circle" id="svc-call-3"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open-State FAQ Section -->
+    <section class="section-pad bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="faq-grid">
+            <div data-reveal>
+              <div class="subtitle-row">
+                <span class="subtitle-label" id="eyebrow-svc-faq"></span>
+                <span class="subtitle-line"></span>
+              </div>
+              <h2 class="heading-style-h2" style="margin-bottom:1.5rem;">Frequently Asked Questions About Our Services</h2>
+              <div class="cta-button-group">
+                <a class="btn-pill btn-pill--on-light btn-pill--triangle" href="contact-us.html">
+                  <span>Ask Our Team</span>
+                  <span class="btn-pill__circle" id="svc-faq-ask"></span>
+                </a>
+                <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
+                  <span>Call (630) 946-9022</span>
+                  <span class="btn-pill__circle" id="svc-faq-call"></span>
+                </a>
+              </div>
+            </div>
+            <div class="faq-list" id="svc-open-faq"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Split -->
+    <section class="cta-banner">
+      <div class="cta-banner__bg">
+        <img src="images/portfolio-exterior.jpg" alt="Custom remodeled residence exterior">
+      </div>
+      <div class="cta-banner__overlay" aria-hidden="true"></div>
+      <div class="container-large">
+        <div class="cta-banner__content" data-reveal>
+          <h2 class="heading-style-h2">Ready to Start Your Project?</h2>
+          <p>Partner with Chavez Construction Inc for dependable commercial and residential general contracting across West Chicagoland.</p>
+          <a class="btn-pill" href="contact-us.html">
+            <span>Contact Us</span>
+            <span class="btn-pill__circle" id="svc-bottom-arrow"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '.' }));</script>
+
+  <script>
+    (function hydrateServices() {
+      const D = window.CHAVEZ_DATA;
+      const I = ChavezShell.ICONS;
+
+      document.getElementById('svc-hero-diamond').innerHTML = I.diamond;
+      document.getElementById('eyebrow-svc-intro').innerHTML = `${I.diamond}<span>Full-Service General Contracting</span>`;
+      document.getElementById('eyebrow-svc-grid').innerHTML = `${I.diamond}<span>Our Services</span>`;
+      document.getElementById('eyebrow-svc-faq').innerHTML = `${I.diamond}<span>Service FAQs</span>`;
+
+      ['svc-call-tri', 'svc-cta-1', 'svc-call-1', 'svc-cta-2', 'svc-call-2', 'svc-cta-3', 'svc-call-3', 'svc-faq-ask', 'svc-faq-call'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = I.triangleRight;
+      });
+      document.getElementById('svc-bottom-arrow').innerHTML = I.arrowRight;
+
+      ChavezShell.mount('#services-compact-form', ChavezShell.renderLeadForm({
+        id: 'services-lead-form',
+        title: 'Tell Us More About Your Project',
+        compact: true
+      }));
+
+      document.getElementById('services-cards-grid').innerHTML = D.services.map(s => `
+        <a class="service-card" href="services/service.html?slug=${s.slug}">
+          <div class="service-card__rule"></div>
+          <h3 class="service-card__title">${s.title}</h3>
+          <p class="service-card__desc">${s.shortDesc}</p>
+          <span class="service-card__link">View Service Details &rarr;</span>
+        </a>
+      `).join('');
+
+      document.getElementById('svc-open-faq').innerHTML = D.faqs.slice(0, 5).map(item => `
+        <div class="faq-item faq-item--static-open is-open">
+          <div class="faq-trigger" style="cursor:default;">
+            <span>${item.q}</span>
+            <span class="faq-plus" aria-hidden="true" style="transform:none;"></span>
+          </div>
+          <div class="faq-panel">
+            <div class="faq-panel__inner"><p>${item.a}</p></div>
+          </div>
+        </div>
+      `).join('');
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

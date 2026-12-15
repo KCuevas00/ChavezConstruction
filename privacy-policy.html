@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06132e">
+  <title>Privacy Policy | Chavez Construction Inc</title>
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.0">
+</head>
+<body>
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+
+  <div id="site-header-mount"></div>
+  <script>ChavezShell.mount('#site-header-mount', ChavezShell.renderHeader({ root: '.', active: '', transparent: false }));</script>
+
+  <main style="padding-top:var(--nav-height);">
+    <section class="section-pad bg-white">
+      <div class="padding-global">
+        <div class="container-large" style="max-width:52rem;">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-priv"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h1 class="h1" style="margin-bottom:0.75rem;">Privacy Policy</h1>
+          <p class="text-muted" style="margin-bottom:2.5rem;">Placeholder Legal Notice · Effective December 2026</p>
+
+          <div style="display:flex; flex-direction:column; gap:1.5rem; color:var(--ink-body); line-height:1.7;">
+            <div>
+              <h2 class="h3" style="margin-bottom:0.5rem;">1. Information We Collect</h2>
+              <p>When you submit a consultation request or contact form on the Chavez Construction Inc website, we collect the contact information you provide—such as your name, email address, phone number, project address, estimated budget range, and project description—solely to respond to your construction inquiry.</p>
+            </div>
+            <div>
+              <h2 class="h3" style="margin-bottom:0.5rem;">2. How We Use Information</h2>
+              <p>Your information is used strictly to schedule project walkthroughs, prepare estimates, communicate regarding your commercial or residential build, and maintain customer records. We never sell or rent your personal contact details to third parties.</p>
+            </div>
+            <div>
+              <h2 class="h3" style="margin-bottom:0.5rem;">3. Contact Regarding Privacy</h2>
+              <p>To update or delete contact details you have shared with Chavez Construction Inc, please call <a href="tel:+16309469022" style="color:var(--brand-green); text-decoration:underline;">(630) 946-9022</a> or email <a href="mailto:info@chavezconstructioninc.com" style="color:var(--brand-green); text-decoration:underline;">info@chavezconstructioninc.com</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '.' }));</script>
+  <script>document.getElementById('eyebrow-priv').innerHTML = `${ChavezShell.ICONS.diamond}<span>Legal</span>`;</script>
+  <script src="js/main.js"></script>
+</body>
+</html>
