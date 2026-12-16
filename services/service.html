@@ -121,7 +121,7 @@
       document.getElementById('svc-det-heading').textContent = svc.introHeading;
       document.getElementById('svc-det-body').textContent = svc.introBody;
       document.getElementById('svc-det-highlights').innerHTML = svc.highlights.map(h => `<li>${h}</li>`).join('');
-      document.getElementById('svc-photos-heading').textContent = `${svc.title} — Completed Work`;
+      document.getElementById('svc-photos-heading').textContent = `${svc.title}: Completed Work`;
 
       document.getElementById('svc-det-diamond').innerHTML = I.diamond;
       document.getElementById('eyebrow-svc-det').innerHTML = `${I.diamond}<span>${svc.category}</span>`;

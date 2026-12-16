@@ -82,7 +82,7 @@ window.CHAVEZ_DATA = {
       shortDesc: 'Custom cabinetry, stone and quartz islands, load-bearing wall removals, backsplash tile, flooring, and recessed lighting.',
       heroImage: 'images/ffa2c98a-1f66-4dad-8335-c9178a8b1d92.jpg',
       introHeading: 'Thoughtful Kitchen Transformations',
-      introBody: 'As highlighted in client reviews, Gerardo and our crew listen carefully to your ideas and offer practical layout and finish suggestions—turning closed-off rooms into bright modern kitchens with custom islands, tile backsplashes, and recessed lighting.',
+      introBody: 'Gerardo and our crew listen carefully to your ideas and offer practical layout and finish suggestions, turning closed-off rooms into bright modern kitchens with custom islands, tile backsplashes, and recessed lighting.',
       highlights: [
         'Load-bearing wall removals to open kitchen & living sightlines',
         'Custom islands, cabinetry installation, countertops & mosaic backsplashes',
@@ -103,7 +103,7 @@ window.CHAVEZ_DATA = {
       shortDesc: 'Custom porcelain and marble tile walk-in showers, waterproof membrane prep, frameless glass doors, soaking tubs, and vanities.',
       heroImage: 'images/5c00e78f-d1f5-4faa-81bf-d846c0ea1989.jpg',
       introHeading: 'Waterproof Tile & Bath Craftsmanship',
-      introBody: 'Every lasting bathroom starts behind the tile with proper waterproofing membranes, level niches, and sloped shower pans—finished cleanly with marble or porcelain tile, frameless glass, and modern fixtures.',
+      introBody: 'Every lasting bathroom starts behind the tile with proper waterproofing membranes, level niches, and sloped shower pans, finished cleanly with marble or porcelain tile, frameless glass, and modern fixtures.',
       highlights: [
         'Full Schluter-style waterproofing & shower pan preparation',
         'Large-format marble, porcelain & subway tile shower enclosures',
@@ -128,7 +128,7 @@ window.CHAVEZ_DATA = {
       shortDesc: 'Commercial flat roofs, residential shingle roofing, exterior lap & vertical siding, fascia, soffits, and seamless gutters.',
       heroImage: 'images/3c2b43f0-8b1c-4aec-acb4-ed647233b573.jpg',
       introHeading: 'Complete Exterior Protection',
-      introBody: 'Clients rely on Chavez Construction INC for roofing, siding, and gutters across both residential homes and commercial flat-roof buildings—delivering weather-tight membrane installations, roof repairs, and clean siding upgrades.',
+      introBody: 'Clients rely on Chavez Construction INC for roofing, siding, and gutters across both residential homes and commercial flat-roof buildings, delivering weather-tight membrane installations, roof repairs, and clean siding upgrades.',
       highlights: [
         'Commercial flat membrane roofing repairs & full replacements',
         'Residential roof tear-offs, decking repair & truss replacement',
@@ -213,7 +213,7 @@ window.CHAVEZ_DATA = {
       shortDesc: 'Site excavation, concrete slab formwork, detached garages, room additions, roof trusses, and rough carpentry.',
       heroImage: 'images/fe9c06d1-1c90-4e76-987e-90eab5810e9e.jpg',
       introHeading: 'From Footings & Slabs to Roof Trusses',
-      introBody: 'Chavez Construction INC handles structural groundwork from start to finish—site clearing, concrete forms and pours, wall framing, roof truss sets, and complete garage or residential addition shells.',
+      introBody: 'Chavez Construction INC handles structural groundwork from start to finish: site clearing, concrete forms and pours, wall framing, roof truss sets, and complete garage or residential addition shells.',
       highlights: [
         'Site excavation, grading, concrete forms & garage slab pours',
         'Detached garages, residential additions & new framing shells',
@@ -362,7 +362,7 @@ window.CHAVEZ_DATA = {
     },
     {
       q: 'How long has Chavez Construction INC been operating?',
-      a: 'Per our BBB profile, Chavez Construction, Inc. was established in 2002 and holds a 5.0-star rating across 13 Google reviews.'
+      a: 'Chavez Construction, Inc. was established in 2002 and holds a 5.0-star rating across 13 Google reviews.'
     }
   ]
 };
