@@ -428,17 +428,24 @@ h3, .h3 {
 }
 
 .brand-logo-svg {
-  height: 3.9rem;
+  height: 3.75rem;
   width: auto;
   display: block;
 }
 
-.footer .brand-logo-svg {
-  height: 5.75rem;
+.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-subline,
+.preloader .brand-logo-svg .logo-subline,
+.footer .brand-logo-svg .logo-subline {
+  fill: #ffffff;
 }
 
-.brand-logo-svg--hero {
-  height: 3.9rem;
+.navbar--solid .brand-logo-svg .logo-subline,
+.navbar--transparent.is-scrolled .brand-logo-svg .logo-subline {
+  fill: var(--brand-navy);
+}
+
+.footer .brand-logo-svg {
+  height: 5.25rem;
 }
 
 .navbar__links {
