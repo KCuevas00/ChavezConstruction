@@ -21,7 +21,7 @@ window.CHAVEZ_DATA = {
     googleReviewCount: 13,
     bbbUrl: 'https://www.bbb.org/us/il/lombard/profile/construction-services/chavez-construction-inc-0654-88277417',
     buildZoomUrl: 'https://www.buildzoom.com/contractor/chavez-construction-inc-aurora',
-    regionLabel: 'Aurora & Northern Illinois',
+    regionLabel: 'Aurora, Northern Illinois & the Illinois Quad Cities',
     copyrightYear: new Date().getFullYear(),
     // Optional form endpoint (e.g., Formspree URL) — leave empty for client-side confirmation
     formEndpoint: ''
@@ -233,17 +233,17 @@ window.CHAVEZ_DATA = {
 
   serviceAreas: [
     { slug: 'aurora-il', city: 'Aurora', state: 'IL', region: 'Located in Aurora, IL', desc: 'Full residential and commercial general contracting, remodeling, roofing, electrical, and storm or fire restoration based in Aurora, IL.' },
+    { slug: 'moline-il', city: 'Moline', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'Residential and commercial general contracting, remodeling, roofing, siding, flooring, and restoration across Moline and the Illinois Quad Cities.' },
+    { slug: 'rock-island-il', city: 'Rock Island', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'Kitchen and bathroom remodeling, interior renovations, roofing, electrical, and commercial work in Rock Island, IL.' },
+    { slug: 'east-moline-il', city: 'East Moline', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'Residential remodeling, exterior siding, decks, roofing, and storm restoration throughout East Moline, IL.' },
+    { slug: 'silvis-il', city: 'Silvis', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'General contracting, kitchen and bath upgrades, concrete framing, and roofing services in Silvis, IL.' },
+    { slug: 'milan-il', city: 'Milan', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'Commercial and residential contracting, remodeling, electrical, and storm damage repairs in Milan, IL.' },
+    { slug: 'coal-valley-il', city: 'Coal Valley', state: 'IL', region: 'Quad Cities (Illinois Side)', desc: 'Custom remodeling, exterior carpentry, decks, roofing, and property restoration in Coal Valley, IL.' },
     { slug: 'naperville-il', city: 'Naperville', state: 'IL', region: 'DuPage & Will County', desc: 'Kitchen and bathroom remodeling, interior renovations, decks, roofing, and commercial contracting in Naperville.' },
     { slug: 'oswego-il', city: 'Oswego', state: 'IL', region: 'Kendall County', desc: 'Residential remodeling, flooring, recessed lighting, exterior siding, and storm restoration in Oswego.' },
-    { slug: 'montgomery-il', city: 'Montgomery', state: 'IL', region: 'Fox Valley', desc: 'General contracting, garages, decks, roofing, and interior renovations in Montgomery.' },
     { slug: 'batavia-il', city: 'Batavia', state: 'IL', region: 'Fox Valley', desc: 'Kitchen and bath renovations, exterior siding, roofing, and electrical upgrades in Batavia.' },
     { slug: 'geneva-il', city: 'Geneva', state: 'IL', region: 'Fox Valley', desc: 'Custom residential remodeling, interior structural changes, and roofing in Geneva.' },
-    { slug: 'st-charles-il', city: 'St. Charles', state: 'IL', region: 'Fox Valley', desc: 'Commercial build-outs, kitchens, baths, decks, and restoration in St. Charles.' },
-    { slug: 'plainfield-il', city: 'Plainfield', state: 'IL', region: 'Will & Kendall County', desc: 'Residential remodeling, storm damage repair, concrete, and framing in Plainfield.' },
-    { slug: 'wheaton-il', city: 'Wheaton', state: 'IL', region: 'DuPage County', desc: 'Kitchen remodeling, bathroom tile work, interior renovations, and exterior repairs in Wheaton.' },
-    { slug: 'downers-grove-il', city: 'Downers Grove', state: 'IL', region: 'DuPage County', desc: 'Commercial and residential remodeling, roofing, and general contracting in Downers Grove.' },
-    { slug: 'bolingbrook-il', city: 'Bolingbrook', state: 'IL', region: 'Will & DuPage County', desc: 'Commercial tenant renovations, roofing, siding, and residential remodeling in Bolingbrook.' },
-    { slug: 'lombard-il', city: 'Lombard', state: 'IL', region: 'DuPage County', desc: 'Interior and exterior construction, roofing, gutters, and restoration services in Lombard.' }
+    { slug: 'plainfield-il', city: 'Plainfield', state: 'IL', region: 'Will & Kendall County', desc: 'Residential remodeling, storm damage repair, concrete, and framing in Plainfield.' }
   ],
 
   /**
@@ -345,8 +345,8 @@ window.CHAVEZ_DATA = {
       a: 'We handle residential and commercial general contracting, kitchen and bathroom remodeling, interior wall removals, flooring, recessed lighting and electrical, roofing, siding, gutters, decks, concrete slabs, and storm or fire restoration.'
     },
     {
-      q: 'Where is Chavez Construction INC located and what are your hours?',
-      a: 'We are located in Aurora, IL, serving Aurora and surrounding Northern Illinois communities. Listed hours are Mon–Sat: Open 24 hours, and you can call Gerardo and the team directly at (630) 946-9022.'
+      q: 'Where is Chavez Construction INC located and what areas do you serve?',
+      a: 'We are located in Aurora, IL and work extensively across Northern Illinois and the Quad Cities area (primarily on the Illinois side, including Moline, Rock Island, East Moline, Silvis, Milan, and surrounding communities). Call Gerardo and the team at (630) 946-9022.'
     },
     {
       q: 'Do you assist with storm, tornado, or fire insurance repairs?',

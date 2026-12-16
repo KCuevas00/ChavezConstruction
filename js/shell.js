@@ -205,7 +205,7 @@
                 ${getLogoSVG('footer')}
               </a>
               <p class="footer__desc">
-                ${biz.name}: Residential &amp; Commercial General Contracting, Remodeling, Roofing &amp; Restoration in Aurora &amp; Northern Illinois.
+                ${biz.name}: Residential &amp; Commercial General Contracting, Remodeling, Roofing &amp; Restoration in ${biz.regionLabel}.
                 <br><br>
                 <strong>Address:</strong> ${biz.address}<br>
                 <strong>Phone:</strong> <a href="${biz.phoneHref}" style="text-decoration:underline;">${biz.phoneParens}</a><br>
