@@ -25,7 +25,8 @@
     arrowRight: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>`,
     arrowDown: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>`,
     arrowLeft: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>`,
-    triangleRight: `<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.2v9.6L13 8 5 3.2z"/></svg>`,
+    triangleRight: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>`,
+    phone: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/></svg>`,
     chevronDown: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`
   };
 
@@ -198,9 +199,9 @@
               <span>Contact Us</span>
               <span class="btn-pill__circle">${ICONS.arrowRight}</span>
             </a>
-            <a class="btn-pill btn-pill--outline btn-pill--triangle" href="${DATA.business.phoneHref}">
+            <a class="btn-pill btn-pill--outline btn-pill--phone" href="${DATA.business.phoneHref}">
               <span>Call ${DATA.business.phoneParens}</span>
-              <span class="btn-pill__circle">${ICONS.triangleRight}</span>
+              <span class="btn-pill__circle">${ICONS.phone}</span>
             </a>
           </div>
         </div>
@@ -333,7 +334,8 @@
               <option value="Storm or Fire Restoration">Storm or Fire Restoration</option>
               <option value="Flooring, Lighting & Electrical">Flooring, Lighting &amp; Electrical</option>
               <option value="Decks & Exterior Carpentry">Decks &amp; Exterior Carpentry</option>
-              <option value="Additions, Framing & Concrete">Additions, Framing &amp; Concrete</option>
+              <option value="New Garages & Additions">New Garages &amp; Additions</option>
+              <option value="Structural Beams & Lifting">Structural Support Beams &amp; Lifting</option>
             </select>
           </div>
           <div class="form-field">

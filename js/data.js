@@ -42,7 +42,8 @@ window.CHAVEZ_DATA = {
         { label: 'Storm & Fire Restoration', page: 'services/service.html?slug=storm-fire-restoration' },
         { label: 'Flooring, Lighting & Electrical', page: 'services/service.html?slug=flooring-electrical' },
         { label: 'Decks & Exterior Carpentry', page: 'services/service.html?slug=decks-exterior' },
-        { label: 'Framing, Additions & Concrete', page: 'services/service.html?slug=framing-additions-concrete' }
+        { label: 'New Garages & Concrete', page: 'services/service.html?slug=framing-additions-concrete' },
+        { label: 'Structural Beams & Lifting', page: 'services/service.html?slug=structural-support-lifting' }
       ]
     },
     { label: 'Service Area', page: 'service-area.html', id: 'service-area' },
@@ -208,25 +209,46 @@ window.CHAVEZ_DATA = {
     },
     {
       slug: 'framing-additions-concrete',
-      title: 'Framing, Additions & Concrete',
+      title: 'New Garages, Additions & Concrete',
       category: 'Commercial & Residential',
-      shortDesc: 'Site excavation, concrete slab formwork, detached garages, room additions, roof trusses, and rough carpentry.',
+      shortDesc: 'Ground-up new garages, site excavation, concrete slab formwork, room additions, roof trusses, and rough carpentry.',
       heroImage: 'images/fe9c06d1-1c90-4e76-987e-90eab5810e9e.jpg',
-      introHeading: 'From Footings & Slabs to Roof Trusses',
-      introBody: 'Chavez Construction INC handles structural groundwork from start to finish: site clearing, concrete forms and pours, wall framing, roof truss sets, and complete garage or residential addition shells.',
+      introHeading: 'New Garages & Structural Additions',
+      introBody: 'Chavez Construction INC builds new garages and structural additions from start to finish: site clearing, concrete forms and slab pours, wall framing, roof truss sets, siding, and roofing.',
       highlights: [
+        'Ground-up detached & attached new garage construction',
         'Site excavation, grading, concrete forms & garage slab pours',
-        'Detached garages, residential additions & new framing shells',
         'Engineered roof trusses & structural rough carpentry',
-        'Commercial & residential structural build-outs'
+        'Residential additions & commercial shell framing'
       ],
       photos: [
-        { src: 'images/fe9c06d1-1c90-4e76-987e-90eab5810e9e.jpg', caption: 'Residential exterior framing & roof shell construction' },
-        { src: 'images/7015b95e-08f0-4d17-b048-85a623ee06df.jpg', caption: 'Custom residential addition framing & Tyvek envelope' },
+        { src: 'images/fe9c06d1-1c90-4e76-987e-90eab5810e9e.jpg', caption: 'New garage and residential exterior framing shell' },
+        { src: 'images/68637705-bf0d-482c-a7b8-7111ee363585.jpg', caption: 'New garage framing, overhead door opening & Tyvek wrap' },
+        { src: 'images/7015b95e-08f0-4d17-b048-85a623ee06df.jpg', caption: 'Custom residential addition framing & roof structure' },
         { src: 'images/918d9ecb-a3f8-426f-a472-8c883efcead5.jpg', caption: 'Reinforced concrete slab formwork & vapor barrier' },
-        { src: 'images/f40539eb-bbd5-467a-895b-fa9642014aef.jpg', caption: 'Freshly poured & finished garage concrete slab' },
+        { src: 'images/f40539eb-bbd5-467a-895b-fa9642014aef.jpg', caption: 'Freshly poured & screeded garage concrete slab' },
         { src: 'images/4eaef521-df25-4544-932c-6cb7d4e286e3.jpg', caption: 'Commercial/residential lot excavation & site prep' },
         { src: 'images/20f72003-e1e1-4e8a-bad4-c94b51e98f40.jpg', caption: 'Precision roof truss framing installation' }
+      ]
+    },
+    {
+      slug: 'structural-support-lifting',
+      title: 'Structural Beams & Lifting',
+      category: 'Commercial & Residential',
+      shortDesc: 'Structural reinforcement from adding load-bearing beam support to lifting and straightening slanted wood and metal structures.',
+      heroImage: 'images/367f453b-f9ac-49c1-9494-8b68e9d32ac5.jpg',
+      introHeading: 'Beam Support & Structural Lifting (Wood & Metal)',
+      introBody: 'Whether removing a load-bearing wall, adding new beam support, or lifting and leveling a slanted or sagging wood or metal structure, Chavez Construction INC handles complex structural corrections safely and squarely.',
+      highlights: [
+        'Adding structural LVL, timber & steel support beams',
+        'Lifting & leveling slanted or settling wood and metal structures',
+        'Load-bearing wall removals & footing/post reinforcement',
+        'Structural stabilization for garages, homes & commercial buildings'
+      ],
+      photos: [
+        { src: 'images/367f453b-f9ac-49c1-9494-8b68e9d32ac5.jpg', caption: 'Heavy structural framing & beam layout' },
+        { src: 'images/701c50cc-372b-41d6-a6e7-10561d531087.jpg', caption: 'Open-span structural framing & ceiling support' },
+        { src: 'images/20f72003-e1e1-4e8a-bad4-c94b51e98f40.jpg', caption: 'Structural roof truss & bearing reinforcement' }
       ]
     }
   ],
@@ -342,7 +364,7 @@ window.CHAVEZ_DATA = {
   faqs: [
     {
       q: 'What residential and commercial services does Chavez Construction INC offer?',
-      a: 'We handle residential and commercial general contracting, kitchen and bathroom remodeling, interior wall removals, flooring, recessed lighting and electrical, roofing, siding, gutters, decks, concrete slabs, and storm or fire restoration.'
+      a: 'We handle residential and commercial general contracting, kitchen and bathroom remodeling, new garages, structural beam support and lifting slanted wood or metal structures, flooring, electrical, roofing, siding, gutters, decks, and storm or fire restoration.'
     },
     {
       q: 'Where is Chavez Construction INC located and what areas do you serve?',

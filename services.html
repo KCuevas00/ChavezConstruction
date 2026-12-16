@@ -193,9 +193,13 @@
       document.getElementById('eyebrow-svc-grid').innerHTML = `${I.diamond}<span>Our Services</span>`;
       document.getElementById('eyebrow-svc-faq').innerHTML = `${I.diamond}<span>Service FAQs</span>`;
 
-      ['svc-call-tri', 'svc-cta-1', 'svc-call-1', 'svc-cta-2', 'svc-call-2', 'svc-cta-3', 'svc-call-3', 'svc-faq-ask', 'svc-faq-call'].forEach(id => {
+              ['svc-cta-1', 'svc-cta-2', 'svc-cta-3', 'svc-faq-ask'].forEach(id => {
         const el = document.getElementById(id);
-        if (el) el.innerHTML = I.triangleRight;
+        if (el) el.innerHTML = I.arrowRight;
+      });
+      ['svc-call-tri', 'svc-call-1', 'svc-call-2', 'svc-call-3', 'svc-faq-call'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = I.phone;
       });
       document.getElementById('svc-bottom-arrow').innerHTML = I.arrowRight;
 

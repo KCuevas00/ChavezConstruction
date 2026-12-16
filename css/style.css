@@ -223,21 +223,24 @@ h3, .h3 {
   background-color: rgba(255, 255, 255, 0.5);
 }
 
-/* ---------- Pill Buttons & Hover Arrow (-45deg) ---------- */
+/* ---------- Modern Pill Buttons & Hover Motion ---------- */
 .btn-pill {
   display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.5rem 0.5rem 0.5rem 1.35rem;
+  justify-content: center;
+  gap: 0.85rem;
+  min-height: 3.125rem;
+  padding: 0.45rem 0.55rem 0.45rem 1.4rem;
   border-radius: var(--radius-pill);
   background-color: var(--brand-green);
-  border: 1px solid var(--white);
+  border: 1.5px solid var(--white);
   color: var(--white);
-  font-size: 1rem;
-  font-weight: 500;
-  line-height: 1;
-  transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base), transform var(--transition-fast);
+  font-size: 0.975rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  box-shadow: 0 4px 12px rgba(6, 19, 46, 0.1);
+  transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base), transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 
 .btn-pill--on-light {
@@ -248,23 +251,26 @@ h3, .h3 {
   background-color: var(--brand-green-dark);
   border-color: var(--brand-green-dark);
   color: var(--white);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(25, 84, 8, 0.22);
 }
 
 .btn-pill--outline {
-  background-color: transparent;
-  border: 1px solid var(--brand-green);
+  background-color: var(--surface-white);
+  border: 1.5px solid var(--brand-green);
   color: var(--brand-green);
+  box-shadow: 0 2px 8px rgba(6, 19, 46, 0.05);
 }
 
 .btn-pill--outline:hover {
-  background-color: var(--surface-light);
+  background-color: rgba(38, 120, 14, 0.06);
   border-color: var(--brand-green-dark);
   color: var(--brand-green-dark);
 }
 
 .btn-pill__circle {
-  width: 2rem;
-  height: 2rem;
+  width: 2.125rem;
+  height: 2.125rem;
   border-radius: var(--radius-full);
   background-color: var(--white);
   color: var(--brand-navy);
@@ -281,8 +287,8 @@ h3, .h3 {
 }
 
 .btn-pill__circle svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: 1rem;
+  height: 1rem;
   transition: transform 0.3s var(--ease-out);
 }
 
@@ -290,8 +296,9 @@ h3, .h3 {
   transform: rotate(-45deg);
 }
 
+.btn-pill--phone:hover .btn-pill__circle svg,
 .btn-pill--triangle:hover .btn-pill__circle svg {
-  transform: translateX(2px);
+  transform: scale(1.08);
 }
 
 .cta-button-group {
@@ -1526,14 +1533,8 @@ h3, .h3 {
 .form-submit-full {
   width: 100%;
   justify-content: center;
-  padding: 0.55rem 0.55rem 0.55rem 1.5rem;
-  position: relative;
+  padding: 0.5rem 1.5rem;
   margin-top: 0.35rem;
-}
-
-.form-submit-full .btn-pill__circle {
-  position: absolute;
-  right: 0.45rem;
 }
 
 .form-feedback {
@@ -2520,11 +2521,7 @@ h3, .h3 {
   .cta-button-group .btn-pill {
     width: 100%;
     justify-content: center;
-    position: relative;
-  }
-  .cta-button-group .btn-pill .btn-pill__circle {
-    position: absolute;
-    right: 0.45rem;
+    padding: 0.5rem 1.35rem;
   }
   .category-filter-bar {
     flex-direction: column;
