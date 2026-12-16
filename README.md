@@ -1,9 +1,9 @@
 # Chavez Construction INC — Website
 
-Multi-page architectural website for **Chavez Construction INC** (`2112 W Galena Blvd, Aurora, IL 60506` · `(630) 946-9022`).
+Multi-page architectural website for **Chavez Construction INC** (Located in Aurora, IL · `(630) 946-9022`).
 
 ## Verified Business Information Integrated
-- **Address:** 2112 W Galena Blvd, Aurora, IL 60506
+- **Location:** Aurora, IL
 - **Phone:** (630) 946-9022
 - **Hours:** Mon–Sat: Open 24 hours
 - **Background:** Established 2002 (BBB Listed), 5.0 ★ (13 Google Reviews)

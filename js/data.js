@@ -13,8 +13,8 @@ window.CHAVEZ_DATA = {
     phoneDisplay: '630.946.9022',
     phoneParens: '(630) 946-9022',
     phoneHref: 'tel:+16309469022',
-    address: '2112 W Galena Blvd, Aurora, IL 60506',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=2112+W+Galena+Blvd+Aurora+IL+60506',
+    address: 'Located in Aurora, IL',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Aurora+IL',
     hours: 'Mon–Sat: Open 24 hours',
     established: 'Established 2002 (BBB Listed)',
     googleRating: '5.0',
@@ -58,7 +58,7 @@ window.CHAVEZ_DATA = {
       shortDesc: 'Commercial exterior build-outs, heavy interior framing, storefronts, flat roofing, and turnkey renovations across Northern Illinois.',
       heroImage: 'images/afc12141-7c64-4c0f-ba88-9c9a381093c0.jpg',
       introHeading: 'Residential & Commercial General Contracting',
-      introBody: 'Based at 2112 W Galena Blvd in Aurora, Chavez Construction INC executes full commercial tenant build-outs, structural wood/steel framing, metal cladding, siding, flat membrane roofs, and complete interior renovations.',
+      introBody: 'Located in Aurora, IL, Chavez Construction INC executes full commercial tenant build-outs, structural wood/steel framing, metal cladding, siding, flat membrane roofs, and complete interior renovations.',
       highlights: [
         'Complete commercial storefront remodeling & covered entryways',
         'Interior commercial structural framing, MEP coordination & drywall',
@@ -232,7 +232,7 @@ window.CHAVEZ_DATA = {
   ],
 
   serviceAreas: [
-    { slug: 'aurora-il', city: 'Aurora', state: 'IL', region: 'Company Headquarters (2112 W Galena Blvd)', desc: 'Full residential and commercial general contracting, remodeling, roofing, electrical, and storm or fire restoration based right in Aurora, IL.' },
+    { slug: 'aurora-il', city: 'Aurora', state: 'IL', region: 'Located in Aurora, IL', desc: 'Full residential and commercial general contracting, remodeling, roofing, electrical, and storm or fire restoration based in Aurora, IL.' },
     { slug: 'naperville-il', city: 'Naperville', state: 'IL', region: 'DuPage & Will County', desc: 'Kitchen and bathroom remodeling, interior renovations, decks, roofing, and commercial contracting in Naperville.' },
     { slug: 'oswego-il', city: 'Oswego', state: 'IL', region: 'Kendall County', desc: 'Residential remodeling, flooring, recessed lighting, exterior siding, and storm restoration in Oswego.' },
     { slug: 'montgomery-il', city: 'Montgomery', state: 'IL', region: 'Fox Valley', desc: 'General contracting, garages, decks, roofing, and interior renovations in Montgomery.' },
@@ -346,7 +346,7 @@ window.CHAVEZ_DATA = {
     },
     {
       q: 'Where is Chavez Construction INC located and what are your hours?',
-      a: 'We are located at 2112 W Galena Blvd, Aurora, IL 60506, serving Aurora and surrounding Northern Illinois communities. Listed hours are Mon–Sat: Open 24 hours, and you can call Gerardo and the team directly at (630) 946-9022.'
+      a: 'We are located in Aurora, IL, serving Aurora and surrounding Northern Illinois communities. Listed hours are Mon–Sat: Open 24 hours, and you can call Gerardo and the team directly at (630) 946-9022.'
     },
     {
       q: 'Do you assist with storm, tornado, or fire insurance repairs?',
