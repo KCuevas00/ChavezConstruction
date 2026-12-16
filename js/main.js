@@ -194,6 +194,7 @@
     const photos = Array.from(wrap.querySelectorAll('.testimonial-photo-wrap img'));
     const prevBtn = wrap.querySelector('[data-testimonial-prev]');
     const nextBtn = wrap.querySelector('[data-testimonial-next]');
+    const counter = wrap.querySelector('[data-testimonial-counter]');
     if (!slides.length) return;
 
     let current = 0;
@@ -201,10 +202,12 @@
       current = (index + slides.length) % slides.length;
       slides.forEach((s, i) => s.classList.toggle('is-active', i === current));
       photos.forEach((p, i) => p.classList.toggle('is-active', i === current));
+      if (counter) counter.textContent = `${current + 1} / ${slides.length}`;
     }
 
     if (prevBtn) prevBtn.addEventListener('click', () => show(current - 1));
     if (nextBtn) nextBtn.addEventListener('click', () => show(current + 1));
+    show(0);
   }
 
   /* ---------- 7. FAQ Accordions ---------- */

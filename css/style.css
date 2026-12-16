@@ -352,7 +352,7 @@ h3, .h3 {
 }
 
 .preloader__logo {
-  width: min(17rem, 72vw);
+  width: min(22rem, 82vw);
   animation: preloaderFadeUp 0.6s var(--ease-out) both;
 }
 
@@ -428,63 +428,17 @@ h3, .h3 {
 }
 
 .brand-logo-svg {
-  height: 3.35rem;
+  height: 3.9rem;
   width: auto;
   display: block;
 }
 
-/* Dynamic SVG colors driven by navbar mode */
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-wordmark,
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-subline,
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-tagline,
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-window {
-  fill: #ffffff;
-}
-
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-chavez {
-  fill: #ffffff;
-}
-
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-roof {
-  fill: var(--brand-lime);
-}
-
-.navbar--solid .brand-logo-svg .logo-wordmark,
-.navbar--solid .brand-logo-svg .logo-subline,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-wordmark,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-subline {
-  fill: var(--brand-navy);
-}
-
-.navbar--solid .brand-logo-svg .logo-chavez,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-chavez {
-  fill: url(#chavezGreenGrad);
-}
-
-.navbar--solid .brand-logo-svg .logo-roof,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-roof {
-  fill: var(--brand-green);
-}
-
-.navbar--solid .brand-logo-svg .logo-tagline,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-tagline {
-  fill: var(--ink-muted);
-}
-
-/* Footer SVG override */
 .footer .brand-logo-svg {
-  height: 3.75rem;
+  height: 5.75rem;
 }
-.footer .brand-logo-svg .logo-chavez {
-  fill: url(#chavezFooterGrad);
-}
-.footer .brand-logo-svg .logo-subline,
-.footer .brand-logo-svg .logo-tagline,
-.footer .brand-logo-svg .logo-window {
-  fill: #ffffff;
-}
-.footer .brand-logo-svg .logo-roof {
-  fill: var(--brand-lime);
+
+.brand-logo-svg--hero {
+  height: 3.9rem;
 }
 
 .navbar__links {
@@ -1368,6 +1322,39 @@ h3, .h3 {
   margin-top: 0.15rem;
 }
 
+.google-rating-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.45rem 0.9rem;
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-small);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--brand-navy);
+  align-self: flex-start;
+}
+
+.google-stars {
+  color: #eab308;
+  letter-spacing: 0.08em;
+}
+
+.testimonial-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.testimonial-counter {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
 .testimonial-controls {
   align-self: flex-end;
   display: flex;
@@ -1841,7 +1828,7 @@ h3, .h3 {
 
 .masked-letter {
   display: inline-block;
-  background-image: url('../images/portfolio-exterior.jpg');
+  background-image: url('../images/93f38ece-0081-4fff-8564-06a7003232bf.jpg');
   background-size: 70vw auto;
   background-position: center 42%;
   background-attachment: fixed;
@@ -1965,6 +1952,74 @@ h3, .h3 {
   color: var(--ink-body);
   line-height: 1.55;
   margin-bottom: 0.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+}
+
+.gallery-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-light);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-small);
+  overflow: hidden;
+  cursor: zoom-in;
+  text-align: left;
+  padding: 0;
+  transition: transform 0.3s var(--ease-out), box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-medium);
+}
+
+.gallery-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--brand-navy);
+}
+
+.gallery-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-out);
+}
+
+.gallery-card:hover .gallery-card__media img {
+  transform: scale(1.05);
+}
+
+.gallery-card__caption {
+  padding: 0.9rem 1.15rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--brand-navy);
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .project-card__footer {

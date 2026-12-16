@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06132e">
-  <title>Service Details | Chavez Construction Inc</title>
+  <title>Service Details &amp; Photos | Chavez Construction INC</title>
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=1.1">
 </head>
 <body>
   <script src="../js/data.js"></script>
@@ -23,7 +23,7 @@
   <main>
     <section class="compact-hero">
       <div class="compact-hero__bg">
-        <img id="svc-hero-img" src="../images/hero-kitchen.jpg" alt="Chavez Construction Inc service showcase">
+        <img id="svc-hero-img" src="../images/ffa2c98a-1f66-4dad-8335-c9178a8b1d92.jpg" alt="Chavez Construction INC project photo">
       </div>
       <div class="compact-hero__overlay" aria-hidden="true"></div>
       <div class="compact-hero__content">
@@ -61,36 +61,48 @@
       </div>
     </section>
 
+    <!-- Real Project Photos For This Specific Service -->
     <section class="section-pad bg-light">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="subtitle-row">
+            <span class="subtitle-label" id="eyebrow-svc-photos"></span>
+            <span class="subtitle-line"></span>
+          </div>
+          <h2 class="heading-style-h2" id="svc-photos-heading" style="margin-bottom:0.75rem;">Project Photos</h2>
+          <p class="text-muted" style="margin-bottom:2rem;">Click any photo to view full-screen in the gallery viewer.</p>
+          <div class="gallery-grid" id="svc-photos-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
       <div class="padding-global">
         <div class="container-large">
           <div class="subtitle-row">
             <span class="subtitle-label" id="eyebrow-svc-more"></span>
             <span class="subtitle-line"></span>
           </div>
-          <h2 class="heading-style-h2" style="margin-bottom:2.25rem;">Explore Related Capabilities</h2>
+          <h2 class="heading-style-h2" style="margin-bottom:2.25rem;">Other Services</h2>
           <div class="services-directory-grid" id="svc-related-grid"></div>
         </div>
       </div>
     </section>
-
-    <section class="cta-banner">
-      <div class="cta-banner__bg">
-        <img src="../images/portfolio-exterior.jpg" alt="Custom remodeled residence">
-      </div>
-      <div class="cta-banner__overlay" aria-hidden="true"></div>
-      <div class="container-large">
-        <div class="cta-banner__content" data-reveal>
-          <h2 class="heading-style-h2">Plan Your Build With Confidence</h2>
-          <p>Reach out to Chavez Construction Inc for an on-site estimate across West Chicagoland.</p>
-          <a class="btn-pill" href="../contact-us.html">
-            <span>Contact Us</span>
-            <span class="btn-pill__circle" id="svc-det-bottom"></span>
-          </a>
-        </div>
-      </div>
-    </section>
   </main>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-label="Service Gallery Lightbox">
+    <div class="lightbox__top">
+      <span class="lightbox__counter">1 / 1</span>
+      <button type="button" class="lightbox__close" aria-label="Close gallery lightbox">&times;</button>
+    </div>
+    <div class="lightbox__stage">
+      <button type="button" class="lightbox__arrow lightbox__arrow--prev" aria-label="Previous image"></button>
+      <img class="lightbox__img" src="" alt="Expanded project photo">
+      <button type="button" class="lightbox__arrow lightbox__arrow--next" aria-label="Next image"></button>
+    </div>
+    <div class="lightbox__thumbs"></div>
+  </div>
 
   <div id="site-footer-mount"></div>
   <script>ChavezShell.mount('#site-footer-mount', ChavezShell.renderFooter({ root: '..' }));</script>
@@ -102,26 +114,49 @@
       const slug = new URLSearchParams(window.location.search).get('slug');
       const svc = D.services.find(s => s.slug === slug) || D.services[0];
 
-      document.title = `${svc.title} | Chavez Construction Inc`;
+      document.title = `${svc.title} | Chavez Construction INC`;
       document.getElementById('svc-hero-img').src = `../${svc.heroImage}`;
       document.getElementById('svc-hero-img').alt = svc.title;
-      document.getElementById('svc-det-title').textContent = `${svc.title} in West Chicagoland`;
+      document.getElementById('svc-det-title').textContent = svc.title;
       document.getElementById('svc-det-heading').textContent = svc.introHeading;
       document.getElementById('svc-det-body').textContent = svc.introBody;
       document.getElementById('svc-det-highlights').innerHTML = svc.highlights.map(h => `<li>${h}</li>`).join('');
+      document.getElementById('svc-photos-heading').textContent = `${svc.title} — Completed Work`;
 
       document.getElementById('svc-det-diamond').innerHTML = I.diamond;
-      document.getElementById('eyebrow-svc-det').innerHTML = `${I.diamond}<span>${svc.category} Service</span>`;
+      document.getElementById('eyebrow-svc-det').innerHTML = `${I.diamond}<span>${svc.category}</span>`;
+      document.getElementById('eyebrow-svc-photos').innerHTML = `${I.diamond}<span>Jobsite Gallery</span>`;
       document.getElementById('eyebrow-svc-more').innerHTML = `${I.diamond}<span>More Services</span>`;
       document.getElementById('svc-det-call').innerHTML = I.triangleRight;
       document.getElementById('svc-det-all').innerHTML = I.arrowRight;
-      document.getElementById('svc-det-bottom').innerHTML = I.arrowRight;
+      document.querySelector('.lightbox__arrow--prev').innerHTML = I.arrowLeft;
+      document.querySelector('.lightbox__arrow--next').innerHTML = I.arrowRight;
 
       ChavezShell.mount('#svc-det-form', ChavezShell.renderLeadForm({
         id: 'service-detail-form',
         title: `Request a ${svc.title} Estimate`,
         compact: true
       }));
+
+      const photoList = (svc.photos || []).map(p => `../${p.src}`);
+      document.getElementById('svc-photos-grid').innerHTML = (svc.photos || []).map((p, idx) => `
+        <button type="button" class="gallery-card" data-svc-photo-idx="${idx}" aria-label="View ${p.caption}">
+          <div class="gallery-card__media">
+            <img src="../${p.src}" alt="${p.caption}" loading="lazy">
+          </div>
+          <div class="gallery-card__caption">
+            <span>${p.caption}</span>
+            <span aria-hidden="true">+</span>
+          </div>
+        </button>
+      `).join('');
+
+      document.querySelectorAll('[data-svc-photo-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.getAttribute('data-svc-photo-idx'));
+          if (window.ChavezLightboxOpen) window.ChavezLightboxOpen(photoList, i);
+        });
+      });
 
       const related = D.services.filter(s => s.slug !== svc.slug).slice(0, 6);
       document.getElementById('svc-related-grid').innerHTML = related.map(s => `

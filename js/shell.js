@@ -2,9 +2,6 @@
  * ==========================================================================
  * CHAVEZ CONSTRUCTION INC — Shared Synchronous Shell & SVG Components
  * ==========================================================================
- * Renders the Preloader, Navbar (with Services Dropdown + Scroll Progress
- * Bar + Mobile Drawer), Reusable 4-Diamond Icons, Pill Buttons, Lead Forms,
- * and Footer consistently across root and subfolder templates.
  */
 
 (function () {
@@ -32,27 +29,75 @@
     chevronDown: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`
   };
 
-  function getLogoSVG(uid) {
-    return `<svg class="brand-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chavez Construction Inc">
+  /**
+   * High-fidelity SVG Emblem faithfully matching chavez-logo-banner.jpg:
+   * Contoured #06132e navy shield, angled lime-to-green pitched roof with
+   * white multi-pane grid window, heavy arched CHAVEZ lettering with white+navy
+   * stroke, curved CONSTRUCTION INC ribbon, tagline, and optional yellow phone.
+   */
+  function getLogoSVG(variant) {
+    const showPhone = variant === 'footer' || variant === 'pre';
+    const vb = showPhone ? '0 0 380 128' : '0 0 380 104';
+    const uid = variant || 'nav';
+
+    return `<svg class="brand-logo-svg" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chavez Construction INC">
       <defs>
-        <linearGradient id="chavezGreenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stop-color="#8be019"/>
-          <stop offset="55%" stop-color="#39a312"/>
-          <stop offset="100%" stop-color="#1f680a"/>
+        <linearGradient id="chavezBodyGrad_${uid}" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#c4ee1e"/>
+          <stop offset="52%" stop-color="#60d111"/>
+          <stop offset="100%" stop-color="#2c8e0b"/>
         </linearGradient>
-        <linearGradient id="chavezFooterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stop-color="#bde71d"/>
-          <stop offset="65%" stop-color="#4ac309"/>
-          <stop offset="100%" stop-color="#2c8a10"/>
+        <linearGradient id="chavezRoofGrad_${uid}" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#a8e21a"/>
+          <stop offset="65%" stop-color="#d2f332"/>
+          <stop offset="100%" stop-color="#76d816"/>
         </linearGradient>
       </defs>
-      <!-- Architectural Roofline Silhouette -->
-      <path class="logo-roof" d="M22 21 L126 3 L194 11 L188 16 L127 10 L36 22 Z"/>
-      <rect class="logo-window" x="128" y="12" width="24" height="7" rx="0.5" opacity="0.9"/>
-      <!-- Bold Brand Name -->
-      <text class="logo-chavez" x="14" y="42" font-family="Urbanist, sans-serif" font-weight="800" font-size="29" letter-spacing="1.5" transform="skewX(-7)">CHAVEZ</text>
-      <text class="logo-subline" x="13" y="54" font-family="Urbanist, sans-serif" font-weight="700" font-size="10.2" letter-spacing="2.3">CONSTRUCTION INC</text>
-      <text class="logo-tagline" x="13" y="63" font-family="Urbanist, sans-serif" font-weight="500" font-size="6.4" letter-spacing="1.35">COMMERCIAL &amp; RESIDENTIAL</text>
+
+      <!-- Contoured Navy Shield Backing matching banner emblem -->
+      <path d="M18 44 L196 4 L274 9 L264 26 L362 31 L366 78 L345 96 L32 100 L14 82 Z"
+            fill="#06132e" stroke="rgba(255,255,255,0.28)" stroke-width="1.6" stroke-linejoin="round"/>
+      ${showPhone ? `<path d="M24 89 Q190 79 354 88 L348 122 Q190 113 30 122 Z" fill="#06132e" stroke="rgba(255,255,255,0.22)" stroke-width="1.4"/>` : ''}
+
+      <!-- Pitched Roof Overhang + Dark Under-Eave + Multi-Pane White Grid Window -->
+      <path d="M24 34 L194 7 L262 11 L258 17 L195 14 L52 34 Z" fill="url(#chavezRoofGrad_${uid})"/>
+      <path d="M68 33 L194 14 L256 17 L246 31 L160 32 Z" fill="#06132e"/>
+      <path d="M60 35 L195 18 L244 21 L240 27 L195 25 L72 37 Z" fill="url(#chavezRoofGrad_${uid})"/>
+
+      <!-- Architectural 6x2 Grid Window inside right roof gable -->
+      <g fill="#ffffff" opacity="0.96" transform="skewX(-10)">
+        <rect x="208" y="12" width="5" height="4"/>
+        <rect x="215" y="12" width="5" height="4"/>
+        <rect x="222" y="12" width="5" height="4"/>
+        <rect x="229" y="12" width="5" height="4"/>
+        <rect x="236" y="12" width="5" height="4"/>
+        <rect x="208" y="17.5" width="5" height="4"/>
+        <rect x="215" y="17.5" width="5" height="4"/>
+        <rect x="222" y="17.5" width="5" height="4"/>
+        <rect x="229" y="17.5" width="5" height="4"/>
+        <rect x="236" y="17.5" width="5" height="4"/>
+      </g>
+
+      <!-- Bold CHAVEZ Wordmark with Crisp White + Deep Navy Double Stroke -->
+      <g transform="translate(18, 66) skewX(-8)">
+        <text x="8" y="0" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="47" letter-spacing="1.5"
+              fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linejoin="round">CHAVEZ</text>
+        <text x="8" y="0" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="47" letter-spacing="1.5"
+              fill="url(#chavezBodyGrad_${uid})" stroke="#06132e" stroke-width="2.4" style="paint-order:stroke fill;">CHAVEZ</text>
+      </g>
+
+      <!-- CONSTRUCTION INC Bold White Sub-Banner -->
+      <text x="190" y="83" text-anchor="middle" font-family="Urbanist, sans-serif" font-weight="800" font-size="18.2" letter-spacing="3.2"
+            fill="#ffffff">CONSTRUCTION INC</text>
+
+      <!-- GENERAL CONTRACTOR COMMERCIAL & RESIDENTIAL -->
+      <text x="190" y="96.5" text-anchor="middle" font-family="Urbanist, sans-serif" font-weight="600" font-size="8.6" letter-spacing="1.15"
+            fill="#e2e8f0">GENERAL CONTRACTOR COMMERCIAL &amp; RESIDENTIAL</text>
+
+      ${showPhone ? `
+      <!-- Yellow Phone Callout in Footer & Preloader -->
+      <text x="190" y="118" text-anchor="middle" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="22.5" letter-spacing="1.5"
+            fill="#ecea27">630-946-9022</text>` : ''}
     </svg>`;
   }
 
@@ -122,7 +167,7 @@
         </div>
         <header class="navbar ${mode}" id="site-navbar">
           <div class="navbar__inner">
-            <a class="navbar__brand" href="${resolveUrl(root, 'index.html')}" aria-label="Chavez Construction Inc Home">
+            <a class="navbar__brand" href="${resolveUrl(root, 'index.html')}" aria-label="Chavez Construction INC Home">
               ${getLogoSVG('nav')}
             </a>
             <nav class="navbar__links" aria-label="Primary Navigation">
@@ -167,83 +212,61 @@
         <footer class="footer">
           <div class="footer__grid">
             <div>
-              <a href="${resolveUrl(root, 'index.html')}" aria-label="Chavez Construction Inc">
+              <a href="${resolveUrl(root, 'index.html')}" aria-label="Chavez Construction INC">
                 ${getLogoSVG('footer')}
               </a>
               <p class="footer__desc">
-                Chavez Construction Inc in ${biz.regionLabel} for commercial build-outs, whole-home remodeling, room additions, and custom construction.
+                ${biz.name} — Residential &amp; Commercial General Contracting, Remodeling, Roofing &amp; Restoration in Aurora &amp; Northern Illinois.
                 <br><br>
+                <strong>Address:</strong> ${biz.address}<br>
                 <strong>Phone:</strong> <a href="${biz.phoneHref}" style="text-decoration:underline;">${biz.phoneParens}</a><br>
-                <span style="opacity:0.78; font-size:0.88rem;">${biz.address}</span>
+                <strong>Hours:</strong> ${biz.hours}
               </p>
-              <div class="footer__badges" aria-label="Company Credentials">
+              <div class="footer__badges" aria-label="Verified Business Highlights">
                 <span class="footer-badge">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-                  Licensed &amp; Insured
+                  <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
+                  5.0 ★ Google Rating (13 Reviews)
                 </span>
                 <span class="footer-badge">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
-                  Commercial &amp; Residential
+                  Established 2002 (BBB Listed)
                 </span>
                 <span class="footer-badge">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
-                  Free Estimates
-                </span>
-                <span class="footer-badge">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>
-                  Placeholder Badge Slot
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+                  Mon–Sat: Open 24 Hours
                 </span>
               </div>
             </div>
 
             <div>
-              <h3 class="footer__col-title">About</h3>
+              <h3 class="footer__col-title">Navigation</h3>
               <ul class="footer__links">
                 <li><a href="${resolveUrl(root, 'index.html')}">Home</a></li>
-                <li><a href="${resolveUrl(root, 'why-us.html')}">Why Us</a></li>
-                <li><a href="${resolveUrl(root, 'our-team.html')}">Our Team</a></li>
-                <li><a href="${resolveUrl(root, 'portfolio.html')}">Portfolio</a></li>
-                <li><a href="${resolveUrl(root, 'developments.html')}">Developments</a></li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 class="footer__col-title">More</h3>
-              <ul class="footer__links">
                 <li><a href="${resolveUrl(root, 'services.html')}">Services</a></li>
                 <li><a href="${resolveUrl(root, 'service-area.html')}">Service Area</a></li>
-                <li><a href="${resolveUrl(root, 'careers.html')}">Careers</a></li>
-                <li><a href="${resolveUrl(root, 'contact-us.html')}">Contact Us</a></li>
+                <li><a href="${resolveUrl(root, 'why-us.html')}">Why Us</a></li>
+                <li><a href="${resolveUrl(root, 'portfolio.html')}">Portfolio</a></li>
               </ul>
             </div>
 
             <div>
-              <h3 class="footer__col-title">Follow us</h3>
-              <ul class="footer__links footer__links--social">
-                <li>
-                  <a href="#social-placeholder" aria-label="Instagram (Placeholder Link)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-                    <span>Instagram</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#social-placeholder" aria-label="Facebook (Placeholder Link)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                    <span>Facebook</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#social-placeholder" aria-label="YouTube (Placeholder Link)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 16 12 10 15 10 9" fill="currentColor"/></svg>
-                    <span>YouTube</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#social-placeholder" aria-label="LinkedIn (Placeholder Link)">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 0 0-4 0"/></svg>
-                    <span>LinkedIn</span>
-                  </a>
-                </li>
+              <h3 class="footer__col-title">Services</h3>
+              <ul class="footer__links">
+                <li><a href="${resolveUrl(root, 'services/service.html?slug=commercial-build-outs')}">Commercial Contracting</a></li>
+                <li><a href="${resolveUrl(root, 'services/service.html?slug=kitchen-remodeling')}">Kitchen Remodeling</a></li>
+                <li><a href="${resolveUrl(root, 'services/service.html?slug=bathroom-remodeling')}">Bathroom Remodeling</a></li>
+                <li><a href="${resolveUrl(root, 'services/service.html?slug=roofing-siding-gutters')}">Roofing &amp; Siding</a></li>
+                <li><a href="${resolveUrl(root, 'services/service.html?slug=storm-fire-restoration')}">Storm &amp; Fire Restoration</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="footer__col-title">Contact</h3>
+              <ul class="footer__links">
+                <li><a href="${biz.phoneHref}">Call ${biz.phoneParens}</a></li>
+                <li><a href="${resolveUrl(root, 'contact-us.html')}">Request an Estimate</a></li>
+                <li><a href="https://www.bbb.org/us/il/lombard/profile/construction-services/chavez-construction-inc-0654-88277417" target="_blank" rel="noopener noreferrer">BBB Business Profile</a></li>
+                <li><a href="https://www.buildzoom.com/contractor/chavez-construction-inc-aurora" target="_blank" rel="noopener noreferrer">BuildZoom Profile</a></li>
               </ul>
             </div>
           </div>
@@ -297,39 +320,26 @@
               <input id="${formId}-zip" name="zip" type="text" placeholder="Zip Code" required>
             </div>
           </div>
-          <div class="form-row-2">
-            <div class="form-field">
-              <label for="${formId}-budget">Investment Level*</label>
-              <select id="${formId}-budget" name="investmentLevel" required>
-                <option value="">Select one...</option>
-                <option value="$25,000 - $75,000">$25,000 – $75,000</option>
-                <option value="$75,000 - $150,000">$75,000 – $150,000</option>
-                <option value="$150,000 - $300,000">$150,000 – $300,000</option>
-                <option value="$300,000 - $500,000">$300,000 – $500,000</option>
-                <option value="$500,000+ Commercial / Custom">$500,000+ Commercial / Custom</option>
-              </select>
-            </div>
-            <div class="form-field">
-              <label for="${formId}-type">Type of Project*</label>
-              <select id="${formId}-type" name="projectType" required>
-                <option value="">Select one...</option>
-                <option value="Commercial Build-Out / Renovation">Commercial Build-Out / Renovation</option>
-                <option value="Kitchen Remodeling">Kitchen Remodeling</option>
-                <option value="Bathroom Remodeling">Bathroom Remodeling</option>
-                <option value="Whole-Home Remodeling">Whole-Home Remodeling</option>
-                <option value="Home / Room Addition">Home / Room Addition</option>
-                <option value="Basement Finishing">Basement Finishing</option>
-                <option value="Custom Home Construction">Custom Home Construction</option>
-                <option value="Exterior / Framing">Exterior / Structural Framing</option>
-              </select>
-            </div>
+          <div class="form-field">
+            <label for="${formId}-type">Type of Project*</label>
+            <select id="${formId}-type" name="projectType" required>
+              <option value="">Select one...</option>
+              <option value="Commercial Contracting / Build-Out">Commercial Contracting / Build-Out</option>
+              <option value="Kitchen Remodeling">Kitchen Remodeling</option>
+              <option value="Bathroom Remodeling">Bathroom Remodeling</option>
+              <option value="Roofing, Siding & Gutters">Roofing, Siding &amp; Gutters</option>
+              <option value="Storm or Fire Restoration">Storm or Fire Restoration</option>
+              <option value="Flooring, Lighting & Electrical">Flooring, Lighting &amp; Electrical</option>
+              <option value="Decks & Exterior Carpentry">Decks &amp; Exterior Carpentry</option>
+              <option value="Additions, Framing & Concrete">Additions, Framing &amp; Concrete</option>
+            </select>
           </div>
           <div class="form-field">
             <label for="${formId}-msg">Tell Us About Your Project</label>
-            <textarea id="${formId}-msg" name="message" placeholder="Share your goals, timeline, and whether this is a commercial or residential space..."></textarea>
+            <textarea id="${formId}-msg" name="message" placeholder="Describe your residential or commercial project, timeline, or repair needs..."></textarea>
           </div>
           <button type="submit" class="btn-pill btn-pill--on-light form-submit-full">
-            <span>Submit Form</span>
+            <span>Request Estimate</span>
             <span class="btn-pill__circle">${ICONS.arrowRight}</span>
           </button>
           <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>

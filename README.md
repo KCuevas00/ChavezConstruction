@@ -1,31 +1,19 @@
-# Chavez Construction Inc — Website
+# Chavez Construction INC — Website
 
-Multi-page architectural website built for **Chavez Construction Inc** (`General Contractor · Commercial & Residential`, `(630) 946-9022`), modeled after the layout, pacing, and interactive motion patterns of `redstartconstruction.com` with colors derived from the Chavez Construction Inc logo.
+Multi-page architectural website for **Chavez Construction INC** (`2112 W Galena Blvd, Aurora, IL 60506` · `(630) 946-9022`).
 
-## Where to Replace Placeholder Content & Images
-
-1. **Business Details, Contact Info, Services, Portfolio, Team & FAQs:**
-   - Open [`js/data.js`](js/data.js) and edit `CHAVEZ_DATA.business`, `services`, `serviceAreas`, `projects`, `team`, `testimonials`, and `faqs`.
-   - To hook up live form submissions (e.g., Formspree, Web3Forms, or a custom endpoint), set `CHAVEZ_DATA.business.formEndpoint`.
-
-2. **Images & Photography (`images/`):**
-   - Replace placeholder files in [`images/`](images/) keeping the same filenames, or update paths inside `js/data.js` and HTML pages:
-     - `hero-kitchen.jpg` — Homepage main hero & whole-home showcase
-     - `service-design.jpg`, `service-build.jpg`, `service-live.jpg` — Homepage Services interactive tabs
-     - `process-discovery.jpg`, `process-design.jpg` — Process steps & design consultation
-     - `portfolio-commercial.jpg`, `portfolio-bathroom.jpg`, `portfolio-basement.jpg`, `portfolio-exterior.jpg` — Portfolio & case studies
-     - `banner-porch.jpg` — Full-bleed mid-page CTA banner
-     - `featured-development.jpg` — Custom & multi-unit developments hero/split
-     - `testimonial-dining.jpg` — Client testimonial spotlight
-     - `team-group.jpg` — Our Team page banner
-     - `chavez-logo-banner.jpg` — Cropped copy of your original uploaded logo graphic
+## Verified Business Information Integrated
+- **Address:** 2112 W Galena Blvd, Aurora, IL 60506
+- **Phone:** (630) 946-9022
+- **Hours:** Mon–Sat: Open 24 hours
+- **Background:** Established 2002 (BBB Listed), 5.0 ★ (13 Google Reviews)
+- **Services & Photos:** Uses the company's real remodeling, kitchen, bathroom, commercial exterior, roofing, framing, deck, and restoration photos inside [`images/`](images/), showcased in both [`portfolio.html`](portfolio.html) (filterable Lightbox gallery) and each dedicated service page ([`services/service.html`](services/service.html)).
+- **Reviews:** Verified 5.0-star Google reviews in [`js/data.js`](js/data.js).
 
 ## Local Preview
-
-Serve the folder locally using any static web server:
 
 ```bash
 python -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Then open `http://localhost:8080`.

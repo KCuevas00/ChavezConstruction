@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06132e">
-  <title>Local Service Area | Chavez Construction Inc</title>
+  <title>Local Service Area | Chavez Construction INC</title>
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=1.1">
 </head>
 <body>
   <script src="../js/data.js"></script>
@@ -23,7 +23,7 @@
   <main>
     <section class="compact-hero">
       <div class="compact-hero__bg">
-        <img src="../images/featured-development.jpg" alt="West Chicagoland residential and commercial construction">
+        <img src="../images/fe9c06d1-1c90-4e76-987e-90eab5810e9e.jpg" alt="Residential construction and framing">
       </div>
       <div class="compact-hero__overlay" aria-hidden="true"></div>
       <div class="compact-hero__content">
@@ -43,7 +43,7 @@
               </div>
               <h2 class="heading-style-h2" id="city-heading"></h2>
               <p id="city-desc"></p>
-              <p>Chavez Construction Inc navigates local permit offices, setback rules, and inspection timelines smoothly so commercial business owners and residential families can focus on the finished space.</p>
+              <p>Based nearby at 2112 W Galena Blvd in Aurora, IL 60506 (Mon–Sat: Open 24 hours), Chavez Construction INC serves residential homeowners and commercial properties with estimates and hands-on jobsite execution.</p>
               <div class="cta-button-group" style="margin-top:2rem;">
                 <a class="btn-pill btn-pill--outline btn-pill--triangle" href="tel:+16309469022">
                   <span>Call (630) 946-9022</span>
@@ -85,9 +85,9 @@
       const slug = new URLSearchParams(window.location.search).get('city');
       const area = D.serviceAreas.find(a => a.slug === slug) || D.serviceAreas[0];
 
-      document.title = `General Contractor in ${area.city}, ${area.state} | Chavez Construction Inc`;
-      document.getElementById('city-hero-title').textContent = `Commercial & Residential Contracting in ${area.city}, ${area.state}`;
-      document.getElementById('city-heading').textContent = `Building Across ${area.city} & ${area.region}`;
+      document.title = `General Contractor in ${area.city}, ${area.state} | Chavez Construction INC`;
+      document.getElementById('city-hero-title').textContent = `Residential & Commercial Contracting in ${area.city}, ${area.state}`;
+      document.getElementById('city-heading').textContent = `Serving ${area.city} & ${area.region}`;
       document.getElementById('city-desc').textContent = area.desc;
       document.getElementById('city-services-heading').textContent = `Services Available in ${area.city}, ${area.state}`;
 
