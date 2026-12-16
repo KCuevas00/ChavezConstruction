@@ -31,62 +31,75 @@
 
   /**
    * Transparent-background SVG Logo matching chavez-logo-banner.jpg:
-   * Pitched lime-to-green roofline with white grid window, heavy outlined
-   * green-gradient CHAVEZ lettering, CONSTRUCTION INC subline, and optional
-   * yellow phone callout in footer & preloader.
+   * Slanted upward-sweeping roofline + white grid window, heavy slanted
+   * CHAVEZ wordmark, white CONSTRUCTION INC & tagline each with crisp #06132e
+   * letter borders, and optional yellow phone in footer & preloader.
    */
   function getLogoSVG(variant) {
     const showPhone = variant === 'footer' || variant === 'pre';
-    const vb = showPhone ? '0 0 360 116' : '0 0 360 92';
+    const vb = showPhone ? '0 0 380 128' : '0 0 380 104';
     const uid = variant || 'nav';
 
     return `<svg class="brand-logo-svg" viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chavez Construction INC">
       <defs>
         <linearGradient id="chavezBodyGrad_${uid}" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stop-color="#c4ee1e"/>
-          <stop offset="52%" stop-color="#58cb10"/>
-          <stop offset="100%" stop-color="#247809"/>
+          <stop offset="0%" stop-color="#c9f31f"/>
+          <stop offset="50%" stop-color="#5cd011"/>
+          <stop offset="100%" stop-color="#257b09"/>
         </linearGradient>
         <linearGradient id="chavezRoofGrad_${uid}" x1="0%" y1="0%" x2="100%" y2="0%">
           <stop offset="0%" stop-color="#9fe016"/>
-          <stop offset="65%" stop-color="#cff330"/>
+          <stop offset="65%" stop-color="#d4f632"/>
           <stop offset="100%" stop-color="#6cd314"/>
         </linearGradient>
       </defs>
 
-      <!-- Pitched Roofline + Dark Under-Eave + Architectural White Grid Window -->
-      <path d="M22 33 L192 5 L264 9 L258 16 L193 13 L48 33 Z"
-            fill="url(#chavezRoofGrad_${uid})" stroke="#06132e" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M64 32 L192 13 L256 16 L246 30 L154 31 Z" fill="#06132e"/>
-      <path d="M56 34 L193 17 L244 20 L239 27 L193 24 L68 36 Z"
-            fill="url(#chavezRoofGrad_${uid})" stroke="#06132e" stroke-width="1.6" stroke-linejoin="round"/>
+      <g transform="rotate(-2.2 190 54)">
+        <!-- Pitched Roofline + Dark Under-Eave + Architectural White Grid Window -->
+        <path d="M30 33 L202 4 L274 8 L268 15 L203 12 L56 33 Z"
+              fill="url(#chavezRoofGrad_${uid})" stroke="#06132e" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M72 32 L202 12 L266 15 L255 29 L164 30 Z" fill="#06132e"/>
+        <path d="M64 34 L203 16 L254 19 L249 26 L203 23 L76 36 Z"
+              fill="url(#chavezRoofGrad_${uid})" stroke="#06132e" stroke-width="1.8" stroke-linejoin="round"/>
 
-      <!-- Architectural 5x2 Grid Window -->
-      <g fill="#ffffff" opacity="0.97" transform="skewX(-10)">
-        <rect x="206" y="11" width="5" height="4"/>
-        <rect x="213" y="11" width="5" height="4"/>
-        <rect x="220" y="11" width="5" height="4"/>
-        <rect x="227" y="11" width="5" height="4"/>
-        <rect x="234" y="11" width="5" height="4"/>
-        <rect x="206" y="16.5" width="5" height="4"/>
-        <rect x="213" y="16.5" width="5" height="4"/>
-        <rect x="220" y="16.5" width="5" height="4"/>
-        <rect x="227" y="16.5" width="5" height="4"/>
-        <rect x="234" y="16.5" width="5" height="4"/>
+        <!-- Architectural 5x2 Grid Window -->
+        <g fill="#ffffff" opacity="0.98" transform="skewX(-12)">
+          <rect x="216" y="10" width="5" height="4"/>
+          <rect x="223" y="10" width="5" height="4"/>
+          <rect x="230" y="10" width="5" height="4"/>
+          <rect x="237" y="10" width="5" height="4"/>
+          <rect x="244" y="10" width="5" height="4"/>
+          <rect x="216" y="15.5" width="5" height="4"/>
+          <rect x="223" y="15.5" width="5" height="4"/>
+          <rect x="230" y="15.5" width="5" height="4"/>
+          <rect x="237" y="15.5" width="5" height="4"/>
+          <rect x="244" y="15.5" width="5" height="4"/>
+        </g>
+
+        <!-- Heavy Slanted CHAVEZ Wordmark -->
+        <g transform="translate(26, 68) skewX(-14)">
+          <text x="6" y="0" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="50" letter-spacing="1.2"
+                fill="url(#chavezBodyGrad_${uid})" stroke="#06132e" stroke-width="5.8" stroke-linejoin="round" style="paint-order:stroke fill;">CHAVEZ</text>
+        </g>
+
+        <!-- Slanted CONSTRUCTION INC with dark navy border around each letter -->
+        <g transform="translate(194, 86) skewX(-11)">
+          <text x="0" y="0" text-anchor="middle" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="18.2" letter-spacing="2.8"
+                fill="#ffffff" stroke="#06132e" stroke-width="5" stroke-linejoin="round" style="paint-order:stroke fill;">CONSTRUCTION INC</text>
+        </g>
+
+        <!-- Slanted Tagline with crisp dark navy letter border -->
+        <g transform="translate(196, 99) skewX(-10)">
+          <text x="0" y="0" text-anchor="middle" font-family="Urbanist, sans-serif" font-weight="800" font-size="8.6" letter-spacing="0.85"
+                fill="#ffffff" stroke="#06132e" stroke-width="2.8" stroke-linejoin="round" style="paint-order:stroke fill;">GENERAL CONTRACTOR COMMERCIAL &amp; RESIDENTIAL</text>
+        </g>
+
+        ${showPhone ? `
+        <g transform="translate(196, 121) skewX(-11)">
+          <text x="0" y="0" text-anchor="middle" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="22" letter-spacing="1.3"
+                fill="#ecea27" stroke="#06132e" stroke-width="4.8" stroke-linejoin="round" style="paint-order:stroke fill;">630-946-9022</text>
+        </g>` : ''}
       </g>
-
-      <!-- Bold CHAVEZ Wordmark (Transparent outside crisp stroke) -->
-      <g transform="translate(12, 68) skewX(-8)">
-        <text x="10" y="0" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="49" letter-spacing="1.5"
-              fill="url(#chavezBodyGrad_${uid})" stroke="#06132e" stroke-width="4.5" stroke-linejoin="round" style="paint-order:stroke fill;">CHAVEZ</text>
-      </g>
-
-      <!-- CONSTRUCTION INC Subline (adapts to light/dark background via CSS) -->
-      <text class="logo-subline" x="180" y="86" text-anchor="middle" font-family="Urbanist, sans-serif" font-weight="800" font-size="18.5" letter-spacing="3.5">CONSTRUCTION INC</text>
-
-      ${showPhone ? `
-      <text x="180" y="109" text-anchor="middle" font-family="Urbanist, Arial Black, sans-serif" font-weight="900" font-size="22" letter-spacing="1.5"
-            fill="#ecea27">630-946-9022</text>` : ''}
     </svg>`;
   }
 

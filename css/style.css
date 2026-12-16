@@ -402,9 +402,10 @@ h3, .h3 {
   color: var(--white);
 }
 
-/* Scrolled or Interior solid white state */
+/* Scrolled, Drawer Open, or Interior solid white state */
 .navbar--solid,
-.navbar--transparent.is-scrolled {
+.navbar--transparent.is-scrolled,
+.navbar.is-drawer-open {
   background-color: var(--surface-white);
   color: var(--brand-navy);
   box-shadow: var(--shadow-nav);
@@ -428,24 +429,13 @@ h3, .h3 {
 }
 
 .brand-logo-svg {
-  height: 3.75rem;
+  height: 3.9rem;
   width: auto;
   display: block;
 }
 
-.navbar--transparent:not(.is-scrolled) .brand-logo-svg .logo-subline,
-.preloader .brand-logo-svg .logo-subline,
-.footer .brand-logo-svg .logo-subline {
-  fill: #ffffff;
-}
-
-.navbar--solid .brand-logo-svg .logo-subline,
-.navbar--transparent.is-scrolled .brand-logo-svg .logo-subline {
-  fill: var(--brand-navy);
-}
-
 .footer .brand-logo-svg {
-  height: 5.25rem;
+  height: 5.5rem;
 }
 
 .navbar__links {
@@ -596,6 +586,10 @@ h3, .h3 {
   justify-content: center;
   z-index: 1002;
   color: inherit;
+}
+
+.navbar__hamburger.is-open {
+  color: var(--brand-navy);
 }
 
 .hamburger-lines {

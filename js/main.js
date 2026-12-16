@@ -80,12 +80,14 @@
       });
     });
 
+    const navbar = document.getElementById('site-navbar');
     const menuBtn = document.getElementById('mobile-menu-btn');
     const drawer = document.getElementById('mobile-drawer');
     if (menuBtn && drawer) {
       function setDrawer(open) {
         menuBtn.classList.toggle('is-open', open);
         drawer.classList.toggle('is-open', open);
+        if (navbar) navbar.classList.toggle('is-drawer-open', open);
         menuBtn.setAttribute('aria-expanded', String(open));
         drawer.setAttribute('aria-hidden', String(!open));
         document.body.style.overflow = open ? 'hidden' : '';
