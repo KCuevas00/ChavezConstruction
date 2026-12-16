@@ -148,9 +148,9 @@
           ).join('');
           return `
             <div>
-              <div class="mobile-drawer__link ${isActive}">
+              <div class="mobile-drawer__link mobile-drawer__link--split ${isActive}">
                 <a href="${resolveUrl(root, item.page)}">${item.label}</a>
-                <button type="button" data-mobile-sub-toggle aria-label="Expand Services" aria-expanded="false" style="padding:0.25rem 0.5rem;">
+                <button type="button" data-mobile-sub-toggle aria-label="Expand Services" aria-expanded="false">
                   ${ICONS.chevronDown}
                 </button>
               </div>

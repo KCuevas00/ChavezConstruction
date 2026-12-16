@@ -664,6 +664,36 @@ h3, .h3 {
   border-bottom: 1px solid var(--surface-muted);
 }
 
+.mobile-drawer__link--split {
+  padding: 0;
+}
+
+.mobile-drawer__link--split > a {
+  flex: 1;
+  display: block;
+  padding: 0.9rem 0;
+}
+
+[data-mobile-sub-toggle] {
+  width: 3rem;
+  height: 3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--brand-navy);
+}
+
+[data-mobile-sub-toggle] svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  transition: transform 0.25s ease;
+}
+
+[data-mobile-sub-toggle][aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
 .mobile-drawer__link.is-active {
   color: var(--brand-green);
 }
