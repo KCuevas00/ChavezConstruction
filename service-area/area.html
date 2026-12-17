@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06132e">
+  <meta name="robots" content="noindex, follow">
   <title>Local Service Area | Chavez Construction INC</title>
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
@@ -106,7 +107,7 @@
       if (cityInput) cityInput.value = area.city;
 
       document.getElementById('city-services-grid').innerHTML = D.services.slice(0, 6).map(s => `
-        <a class="service-card" href="../services/service.html?slug=${s.slug}">
+        <a class="service-card" href="../services/${s.slug}.html">
           <div class="service-card__rule"></div>
           <h3 class="service-card__title">${s.title}</h3>
           <p class="service-card__desc">${s.shortDesc}</p>

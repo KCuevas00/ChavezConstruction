@@ -4,15 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06132e">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="geo.region" content="US-IL">
+  <meta name="geo.placename" content="Aurora, Illinois">
   <title>Service Area | Chavez Construction INC | Aurora &amp; Illinois Quad Cities</title>
-  <meta name="description" content="Located in Aurora, IL. Chavez Construction INC serves Aurora, Northern Illinois, and the Quad Cities area (primarily the Illinois side).">
+  <meta name="description" content="Located in Aurora, IL. Chavez Construction INC serves Aurora, Northern Illinois, and the Quad Cities area (Moline, Rock Island, East Moline, Silvis, Milan, Coal Valley). Call (630) 946-9022.">
+  <link rel="canonical" href="https://chavezconstruction-il.com/service-area.html">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chavez Construction INC">
+  <meta property="og:url" content="https://chavezconstruction-il.com/service-area.html">
+  <meta property="og:title" content="Service Area | Chavez Construction INC | Aurora &amp; Illinois Quad Cities">
+  <meta property="og:description" content="Serving Aurora, Fox Valley, and the Illinois side of the Quad Cities for commercial &amp; residential construction.">
+  <meta property="og:image" content="https://chavezconstruction-il.com/images/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Service Area | Chavez Construction INC | Aurora &amp; Illinois Quad Cities">
+  <meta name="twitter:description" content="Serving Aurora, Northern Illinois, and the Illinois Quad Cities. Call (630) 946-9022.">
+  <meta name="twitter:image" content="https://chavezconstruction-il.com/images/og-preview.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=1.1">
+  <link rel="stylesheet" href="css/style.css?v=1.2">
 </head>
 <body>
   <script src="js/data.js"></script>
@@ -123,7 +145,7 @@
       }));
 
       document.getElementById('area-cities-grid').innerHTML = D.serviceAreas.map(a => `
-        <a class="city-card" href="service-area/area.html?city=${a.slug}">
+        <a class="city-card" href="service-area/${a.slug}.html">
           <div>
             <div style="font-size:1.125rem; font-weight:600; color:var(--brand-navy);">${a.city}, ${a.state}</div>
             <div style="font-size:0.85rem; color:var(--ink-muted); margin-top:0.2rem;">${a.region}</div>
@@ -133,7 +155,7 @@
       `).join('');
 
       document.getElementById('area-services-grid').innerHTML = D.services.map(s => `
-        <a class="service-card" href="services/service.html?slug=${s.slug}">
+        <a class="service-card" href="services/${s.slug}.html">
           <div class="service-card__rule"></div>
           <h3 class="service-card__title">${s.title}</h3>
           <p class="service-card__desc">${s.shortDesc}</p>

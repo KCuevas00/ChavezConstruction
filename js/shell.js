@@ -255,11 +255,12 @@
             <div>
               <h3 class="footer__col-title">Services</h3>
               <ul class="footer__links">
-                <li><a href="${resolveUrl(root, 'services/service.html?slug=commercial-build-outs')}">Commercial Contracting</a></li>
-                <li><a href="${resolveUrl(root, 'services/service.html?slug=kitchen-remodeling')}">Kitchen Remodeling</a></li>
-                <li><a href="${resolveUrl(root, 'services/service.html?slug=bathroom-remodeling')}">Bathroom Remodeling</a></li>
-                <li><a href="${resolveUrl(root, 'services/service.html?slug=roofing-siding-gutters')}">Roofing &amp; Siding</a></li>
-                <li><a href="${resolveUrl(root, 'services/service.html?slug=storm-fire-restoration')}">Storm &amp; Fire Restoration</a></li>
+                <li><a href="${resolveUrl(root, 'services/commercial-build-outs.html')}">Commercial Contracting</a></li>
+                <li><a href="${resolveUrl(root, 'services/kitchen-remodeling.html')}">Kitchen Remodeling</a></li>
+                <li><a href="${resolveUrl(root, 'services/bathroom-remodeling.html')}">Bathroom Remodeling</a></li>
+                <li><a href="${resolveUrl(root, 'services/roofing-siding-gutters.html')}">Roofing &amp; Siding</a></li>
+                <li><a href="${resolveUrl(root, 'services/storm-fire-restoration.html')}">Storm &amp; Fire Restoration</a></li>
+                <li><a href="${resolveUrl(root, 'services/structural-support-lifting.html')}">Structural Beams &amp; Lifting</a></li>
               </ul>
             </div>
 

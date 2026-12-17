@@ -35,15 +35,15 @@ window.CHAVEZ_DATA = {
       id: 'services',
       dropdown: [
         { label: 'All Services', page: 'services.html' },
-        { label: 'Commercial Build-Outs', page: 'services/service.html?slug=commercial-build-outs' },
-        { label: 'Kitchen Remodeling', page: 'services/service.html?slug=kitchen-remodeling' },
-        { label: 'Bathroom Remodeling', page: 'services/service.html?slug=bathroom-remodeling' },
-        { label: 'Roofing, Siding & Gutters', page: 'services/service.html?slug=roofing-siding-gutters' },
-        { label: 'Storm & Fire Restoration', page: 'services/service.html?slug=storm-fire-restoration' },
-        { label: 'Flooring, Lighting & Electrical', page: 'services/service.html?slug=flooring-electrical' },
-        { label: 'Decks & Exterior Carpentry', page: 'services/service.html?slug=decks-exterior' },
-        { label: 'New Garages & Concrete', page: 'services/service.html?slug=framing-additions-concrete' },
-        { label: 'Structural Beams & Lifting', page: 'services/service.html?slug=structural-support-lifting' }
+        { label: 'Commercial Build-Outs', page: 'services/commercial-build-outs.html' },
+        { label: 'Kitchen Remodeling', page: 'services/kitchen-remodeling.html' },
+        { label: 'Bathroom Remodeling', page: 'services/bathroom-remodeling.html' },
+        { label: 'Roofing, Siding & Gutters', page: 'services/roofing-siding-gutters.html' },
+        { label: 'Storm & Fire Restoration', page: 'services/storm-fire-restoration.html' },
+        { label: 'Flooring, Lighting & Electrical', page: 'services/flooring-electrical.html' },
+        { label: 'Decks & Exterior Carpentry', page: 'services/decks-exterior.html' },
+        { label: 'New Garages & Concrete', page: 'services/framing-additions-concrete.html' },
+        { label: 'Structural Beams & Lifting', page: 'services/structural-support-lifting.html' }
       ]
     },
     { label: 'Service Area', page: 'service-area.html', id: 'service-area' },

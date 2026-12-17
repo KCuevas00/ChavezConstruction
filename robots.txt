@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chavezconstructioninc.com/sitemap.xml
+Sitemap: https://chavezconstruction-il.com/sitemap.xml

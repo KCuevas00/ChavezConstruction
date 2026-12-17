@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06132e">
+  <meta name="robots" content="noindex, follow">
   <title>Service Details &amp; Photos | Chavez Construction INC</title>
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico">
@@ -160,7 +161,7 @@
 
       const related = D.services.filter(s => s.slug !== svc.slug).slice(0, 6);
       document.getElementById('svc-related-grid').innerHTML = related.map(s => `
-        <a class="service-card" href="service.html?slug=${s.slug}">
+        <a class="service-card" href="${s.slug}.html">
           <div class="service-card__rule"></div>
           <h3 class="service-card__title">${s.title}</h3>
           <p class="service-card__desc">${s.shortDesc}</p>
