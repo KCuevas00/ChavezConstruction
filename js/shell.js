@@ -223,6 +223,7 @@
                 <br><br>
                 <strong>Address:</strong> ${biz.address}<br>
                 <strong>Phone:</strong> <a href="${biz.phoneHref}" style="text-decoration:underline;">${biz.phoneParens}</a><br>
+                <strong>Email:</strong> <a href="${biz.emailHref}" style="text-decoration:underline;">${biz.email}</a><br>
                 <strong>Hours:</strong> ${biz.hours}
               </p>
               <div class="footer__badges" aria-label="Verified Business Highlights">
@@ -268,6 +269,7 @@
               <h3 class="footer__col-title">Contact</h3>
               <ul class="footer__links">
                 <li><a href="${biz.phoneHref}">Call ${biz.phoneParens}</a></li>
+                <li><a href="${biz.emailHref}">${biz.email}</a></li>
                 <li><a href="${resolveUrl(root, 'contact-us.html')}">Request an Estimate</a></li>
                 <li><a href="https://www.bbb.org/us/il/lombard/profile/construction-services/chavez-construction-inc-0654-88277417" target="_blank" rel="noopener noreferrer">BBB Business Profile</a></li>
                 <li><a href="https://www.buildzoom.com/contractor/chavez-construction-inc-aurora" target="_blank" rel="noopener noreferrer">BuildZoom Profile</a></li>

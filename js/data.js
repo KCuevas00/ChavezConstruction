@@ -13,6 +13,8 @@ window.CHAVEZ_DATA = {
     phoneDisplay: '630.946.9022',
     phoneParens: '(630) 946-9022',
     phoneHref: 'tel:+16309469022',
+    email: 'Chavezconstruction1.co@gmail.com',
+    emailHref: 'mailto:Chavezconstruction1.co@gmail.com',
     address: 'Located in Aurora, IL',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Aurora+IL',
     hours: 'Mon–Sat: Open 24 hours',
